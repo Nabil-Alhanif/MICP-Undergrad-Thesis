@@ -76,7 +76,11 @@
             // set text(color)
             it
         } else {
-            set text(color-main, font: "Inconsolata", size: 12pt * 0.95)
+            set text(
+                color-main,
+                font: "Inconsolata Nerd Font",
+                size: 12pt * 0.95,
+            )
             if (it.dest.contains("orcid.org")) {
                 it
             } else {
@@ -302,12 +306,14 @@
                 // Author
                 v(1cm)
                 text(size: 18pt, weight: "bold")[#author.name]
+                /*
                 link("https://orcid.org/" + author.orcid)[
                     #box(
                         height: 10pt,
                         move(image("assets/orcid.svg"), dx: 1pt),
                     )
                 ]
+                */
                 linebreak()
                 text(size: 13pt, weight: "light")[#author.email]
 
@@ -323,9 +329,11 @@
                         column-gutter: 0.8em,
                         row-gutter: 0.7em,
                         align: (left, left),
+                        /*
                         [*First supervisor*], [#supervisor-first],
                         [*Second supervisor*], [#supervisor-second],
-                        [*Advisor*], [#supervisor],
+                        */
+                        [*Supervisor*], [#supervisor],
                     )
                 ]
 
@@ -355,13 +363,15 @@
 
             *Written by:* #author.name
             #linebreak()
-            ORCID: #link("https://orcid.org/" + author.orcid)[#author.orcid] | Email: #author.email | #author.homepage
+            /*ORCID: #link("https://orcid.org/" + author.orcid)[#author.orcid] | */Email: #author.email | #author.homepage
 
+            /*
             *First supervisor:* #supervisor-first
             #linebreak()
             *Second supervisor:* #supervisor-second
             #linebreak()
-            *Advisor:* #supervisor
+            */
+            *Supervisor:* #supervisor
 
             #report-type | #date.display("[month repr:long] [day padding:none], [year]")
         ]
@@ -372,6 +382,7 @@
         #line(length: 100%, stroke: 0.5pt)
         #v(1em)
 
+        /*
         // License text and logo
         #grid(
             columns: (1fr, auto),
@@ -387,6 +398,7 @@
         )
 
         The logo/seal is property of #university and exempt from this license. Its usage in the background of this Thesis' title page was generously granted by #todo[finish]
+        */
 
         This thesis was written using #strong(link("http://github.com/typst/typst/")[Typst]), a modern typesetting system with an open-source compiler. The initial template comes from #link("https://github.com/splines/typst-starter")[Typst-Starter].
 
@@ -396,11 +408,15 @@
 
         *Declaration*
 
+        /*
         GitHub Copilot \[AI chatbot powered by Large Language Models (LLMs), integrated into VSCode\] was used to assist with writing (formulation and wording) and coding. Any output by LLMs was critically reviewed and edited by the author, and all final decisions regarding content and phrasing were made by the author. The author is solely responsible for the content of this thesis.
+        */
 
         I hereby declare that I have written this thesis independently and have not used any sources or aids other than those specified.
 
+        /*
         Ich versichere, dass ich diese Arbeit selbstständig verfasst und keine anderen als die angegebenen Quellen und Hilfsmittel benutzt habe.
+        */
 
         Place#todo[insert place],
         #date.display("[month repr:long] [day padding:none], [year]")

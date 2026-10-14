@@ -1,4 +1,4 @@
-#import "../template/globals.typ": *
+#import "../../template/globals.typ": *
 #import "@preview/metalogo:1.2.0": LaTeX
 
 
@@ -53,7 +53,7 @@ The setup should be described in the Typst-Starter Readme of this project. Essen
 Place your assets in the `assets/` folder and import them as shown for @fig:butterfly. Always prefer vector graphics over raster images since vector graphics scale without loss of quality (you can zoom in as much as you like and they will still look crisp). And their file size is typically a lot smaller than raster images. If you want to edit vector graphics, there are online tools like #link("https://www.vectorpea.com/")[Vectorpea]. I personally use #link("https://www.affinity.studio/de_de")[Affinity] (coming from Adobe Illustrator & Photoshop).
 
 #figure(
-    image("../assets/butterfly.svg", width: 30%),
+    image("../../assets/butterfly.svg", width: 30%),
     caption: [A butterfly. Taken from @cite:butterfly.],
 ) <fig:butterfly>
 
