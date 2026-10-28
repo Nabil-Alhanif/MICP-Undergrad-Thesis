@@ -30,6 +30,11 @@
 
 // Content
 #show: arabic-numbering.with(reset: true, alternate: true)
+#include "content/1-introduction.typ"
+#include "content/2-literature-review.typ"
+#include "content/3-objectives.typ"
+#include "content/4-proposed-method.typ"
+#include "content/5-prelim-result.typ"
 
 // Bibliography
 #show bibliography: set heading(numbering: "1")

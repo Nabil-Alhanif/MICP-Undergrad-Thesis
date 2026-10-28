@@ -1,6 +1,7 @@
 #import "@preview/physica:0.9.5": *
 #import "@preview/equate:0.3.2": *
 #import "@preview/unify:0.7.1": *
+#import "@preview/chemformula:0.1.3": ch
 
 #import "@preview/subpar:0.2.2"
 #import "@preview/dashy-todo:0.0.2": *
