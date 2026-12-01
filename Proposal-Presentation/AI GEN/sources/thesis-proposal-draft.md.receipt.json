@@ -1,0 +1,32 @@
+{
+  "schema": "seaslides-source-conversion/v1",
+  "status": "pass_with_warnings",
+  "created_at": "2026-12-01T20:23:26.581375+00:00",
+  "source": {
+    "kind": "file",
+    "path": "Thesis Proposal Presentation Draft.pdf",
+    "sha256": "2115c775bae2f37791de7e9d03f44ee7fabd865e95f8653a9ab3e3623ddfeb30",
+    "size_bytes": 979834
+  },
+  "output": {
+    "kind": "file",
+    "path": "thesis-proposal-draft.md",
+    "sha256": "03b05328672d3a64056594ab7f8166818564017eb397cdb7f05e40d93590a38c",
+    "size_bytes": 10132
+  },
+  "converter": {
+    "name": "pdf_to_md",
+    "version": "1.0.0"
+  },
+  "warnings": [
+    "PyMuPDF was explicitly selected; mathematical formulas and complex layouts may be degraded"
+  ],
+  "content_profile": {
+    "line_count": 455,
+    "heading_count": 29,
+    "table_separator_count": 1,
+    "image_reference_count": 17,
+    "fenced_code_block_count": 0,
+    "non_whitespace_chars": 8590
+  }
+}

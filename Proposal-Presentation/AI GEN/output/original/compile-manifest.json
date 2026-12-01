@@ -1,0 +1,155 @@
+{
+  "artifacts": [
+    {
+      "path": "output/slides.pdf",
+      "sha256": "8aa364eb69ab7352dbe5abe5a927086d33e08f64cb3f37f012cf34c56538f24f",
+      "size": 922694
+    },
+    {
+      "path": "output/overview.png",
+      "sha256": "debaebc79473371edf83cf77c4915833ff772eb851441ba87b61ba6a9e2d9c68",
+      "size": 1029890
+    },
+    {
+      "path": "output/pngs/slide_01.png",
+      "sha256": "faf97553cec877c4c64659c78785f5faf644e5f71d272ea3661edaa0644c5f95",
+      "size": 123027
+    },
+    {
+      "path": "output/pngs/slide_02.png",
+      "sha256": "c46cf1747b742e461018cdc5cf463fbc2a8c3c3f17ba7a283b9ca2044b442518",
+      "size": 343304
+    },
+    {
+      "path": "output/pngs/slide_03.png",
+      "sha256": "1e2710f6076a04368c9a8a6fc7fb460e1839d2d84f5305690a4e49b5c7c809e2",
+      "size": 136396
+    },
+    {
+      "path": "output/pngs/slide_04.png",
+      "sha256": "827a3130bbe55304a3a7c665f7b630f9ef3b3d4b403e59822e09ac301f8004a5",
+      "size": 594419
+    },
+    {
+      "path": "output/pngs/slide_05.png",
+      "sha256": "a4058bb3d4c902e673f2a486d2e02e3993c04b360df13b7f5eec5daeb6fdec8b",
+      "size": 440066
+    },
+    {
+      "path": "output/pngs/slide_06.png",
+      "sha256": "ea32bc4307b7068d960f7451b74712dcca53154c739a0da8932d9e9d5a89f2fb",
+      "size": 145853
+    },
+    {
+      "path": "output/pngs/slide_07.png",
+      "sha256": "eca6a6d9081d265c0ad5184d907ed7e1996903f21c6404ef9fddfb977c7994e0",
+      "size": 167348
+    },
+    {
+      "path": "output/pngs/slide_08.png",
+      "sha256": "0b3d3b5722d1779332280e383e2fb0dc5ef76da0217cfb3f3772643727d40b7b",
+      "size": 400240
+    },
+    {
+      "path": "output/pngs/slide_09.png",
+      "sha256": "cef44dae827b4de2b87d4f2f24931c335a3adfb93b26e33808f57239e0b97ac5",
+      "size": 107383
+    },
+    {
+      "path": "output/pngs/slide_10.png",
+      "sha256": "bb3ce47134ab1c58e1462238e7e2c9477ae5b92cf03acdd6d3ce86f318b4a1bb",
+      "size": 228708
+    },
+    {
+      "path": "output/pngs/slide_11.png",
+      "sha256": "1d32e0fcd1aa26c9bde7e8777067e0a19d6e1662c1dd9f71882a3c3c74ca55c1",
+      "size": 113976
+    },
+    {
+      "path": "output/pngs/slide_12.png",
+      "sha256": "7a7b24712af4f8d6678a6c8672b26e9821a635be4c2a86ffc26feae14538c0f4",
+      "size": 148118
+    },
+    {
+      "path": "output/pngs/slide_13.png",
+      "sha256": "fc46b907e48e78d070d7d21710bc5fbf09c2709289f81cfde34ed6627aacd8e8",
+      "size": 310378
+    },
+    {
+      "path": "output/pngs/slide_14.png",
+      "sha256": "c4755b90c8b8fd9cf9d735a4b805bd5186a5c666fa85b3915ffdd9df09a42bdd",
+      "size": 517005
+    },
+    {
+      "path": "output/pngs/slide_15.png",
+      "sha256": "f662c1f41ae72daafbc26bec6ec9d2b41fda830e40495ed2e8f3980c960eeb88",
+      "size": 86892
+    },
+    {
+      "path": "output/pngs/slide_16.png",
+      "sha256": "0cdb5c0d385980aa2af2560cf9a73d16ee8d11f872e0e5f3d27ea1787b3894ed",
+      "size": 429310
+    },
+    {
+      "path": "output/pngs/slide_17.png",
+      "sha256": "1b3d875ca3756dd204993a70970285c3a1ae83b98e561640c32a2e9b6b15376f",
+      "size": 113401
+    },
+    {
+      "path": "output/pngs/slide_18.png",
+      "sha256": "db243b18d4dd48d413c9e6c564e202456b2b10556c39ed531f446c95ac6239f7",
+      "size": 383637
+    },
+    {
+      "path": "output/pngs/slide_19.png",
+      "sha256": "5b90230befdc8f695cfaf696cb9cf1e644069480bea72e7605d9dd57e8dfb478",
+      "size": 93111
+    },
+    {
+      "path": "output/pngs/slide_20.png",
+      "sha256": "e28e2c09b3803a107649701eabdb0c24761b7e68360e8f8b87720a807ba02eea",
+      "size": 494610
+    },
+    {
+      "path": "output/pngs/slide_21.png",
+      "sha256": "baa603de6975ac28dfd60619ad743b55b7d368f7f168b46e0b40ed625a7d78a1",
+      "size": 72310
+    },
+    {
+      "path": "output/pngs/slide_22.png",
+      "sha256": "4d63c83c510241e7923e647cdecba62d486347fef92713e4080982d7f9ae18a1",
+      "size": 90967
+    },
+    {
+      "path": "output/pngs/slide_23.png",
+      "sha256": "910128425a2af380c268deefe6e9c96579c6da11eaf3673ee97a7a5161c1d551",
+      "size": 57595
+    },
+    {
+      "path": "output/pngs/slide_24.png",
+      "sha256": "da1d185fd0759b4fa1497e55e44d7e9325952151740043d404eb9b712485b2bd",
+      "size": 137804
+    },
+    {
+      "path": "output/pngs/slide_25.png",
+      "sha256": "1edcfe2a40b8065353b23d6812d358dfefb3508beede23c116ccc800b0be867d",
+      "size": 100865
+    },
+    {
+      "path": "output/pngs/slide_26.png",
+      "sha256": "3ffb555ea35fe3f468f779334aea4bf42b93c3ac13770453f6f99bec19a279e1",
+      "size": 362242
+    },
+    {
+      "path": "output/pngs/slide_27.png",
+      "sha256": "dbb530d7a31e853b1ddf025ea1f3618a63df42d3ff926498a5a93a70748d2bf1",
+      "size": 14724
+    }
+  ],
+  "completed_at": "2026-12-01T14:15:02.035002-07:00",
+  "entry": "main-original.typ",
+  "entry_sha256": "4eb8cd42b829893a71a99694ef7c6742959519ada171eb7eba1ea484651c9cdc",
+  "page_count": 27,
+  "schema_version": 1,
+  "tool": "typst_compiler.py"
+}
