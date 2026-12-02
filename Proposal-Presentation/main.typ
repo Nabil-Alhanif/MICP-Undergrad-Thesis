@@ -1,10 +1,24 @@
 #import "@preview/touying:0.8.0": *
 #import "@preview/chemformula:0.1.3": ch
 #import "@preview/lilaq:0.6.0" as lq
+#import "@preview/physica:0.9.5": *
+#import "@preview/equate:0.3.2": *
+#import "@preview/unify:0.7.1": *
+
+#import "@preview/subpar:0.2.2"
+#import "@preview/dashy-todo:0.0.2": *
+#import "@preview/embiggen:0.0.1": *
+#import "@preview/booktabs:0.0.4": *
+
 #import "template.typ": *
 
-#show figure.caption: set text(size: 14pt)
+#show figure.where(kind: image): set text(size: 14pt)
+#show figure.where(kind: table): set figure.caption(position: top)
+#show figure.where(kind: image): set figure.caption(
+    position: bottom,
+)
 
+#show cite: it => super(it)
 
 #show: ubc-research-theme.with(
     aspect-ratio: "16-9",
@@ -246,7 +260,7 @@
         [pH],
         [
             - Mine tailing ranges acidic to slightly basic @shengoReviewPracticesManagements2021
-            - _S. pasteurii_ grows best around pH 9
+            - _S. pasteurii_ grows best at pH 9 @okwadhaOptimumConditionsMicrobial2010@lapierreRevealingNutritionalRequirements2020
             - Urease highest activity at pH 8.5 @omoregieLowcostCultivationSporosarcina2019
         ],
         fill: palette.pale-orange,
@@ -267,7 +281,7 @@
 == MICP - Bacterial Type
 #highlight-block(
     [
-        Ureolytic Bacteria
+        Ureolytic Bacteria @BiomineralizationSustainableConstruction2015
     ],
     [
         Produced urease enzyme for urea hydrolysis
@@ -279,7 +293,7 @@
         #v(0.5em)
         *_S. pasteurii_* as model organism
 
-        *Local bacteria* is preferred:
+        *Local bacteria* is preferred @dejongBiogeochemicalProcessesGeotechnical2013a:
         - Better fit to local subsurface environment
         - Easier permit application
     ],
@@ -288,32 +302,28 @@
 )
 == MICP - Cementation Condition
 
-#cols(columns: (1.5fr, 1fr))[
-    #block(
-        width: auto,
-        fill: palette.pale-orange,
-        stroke: (4pt + palette.accent-orange),
-        inset: (x: 1em, y: 0.85em),
-    )[
-        #text(
-            [*#ch("CO(NH2)2 &+ 2H2O + Ca2+ \\ &-> CaCO3 + 2NH4+ + 2OH-")*],
-        )
+#cols(columns: (1.9fr, 1fr))[
+    #align(center)[
+        #block(
+            width: auto,
+            fill: palette.pale-orange,
+            stroke: (4pt + palette.accent-orange),
+            inset: (x: 1em, y: 0.85em),
+        )[
+            #text(
+                [*#ch("CO(NH2)2 &+ 2H2O + Ca2+ \\ &-> CaCO3 + 2NH4+ + 2OH-")*],
+            )
+        ]
     ]
     #highlight-block([Formulation], [
         - Urea and #ch[Ca2+]
         - May contain culture media + buffer
-        /*
-        - Commonly used: 0.1 - 1 M of both urea & Ca2+
-            - Reaction is equimolar, in practice one is sometimes higher than the other
-            - No consensus on which one should have higher concentration
-        - Particle distribution is more uniform at lower concentration level
-        */
     ])
     #highlight-block([Concentration], [
         - Commonly varied from 0.01 - 1M
         - May not be equimolar
             - No consensus on which one should be higher
-        - Lower concentration $->$ more uniform precipitation
+        - Lower concentration $->$ more uniform precipitation @alqabanyFactorsAffectingEfficiency2011
     ])
 ][
     #figure(
@@ -362,71 +372,96 @@
 ]
 
 == MICP - pH
-- Mine tailings ranges from pH 4 – 8
-- Optimum urease pH 8.5
-- S. pasteurii grows best at pH 9
-- Urealysis release OH- ions, increasing pH
-    - Buffer required to maintain pH
-- Bacteria growth slowed at pH > 11
-- Bacteria tends to self-correct pH to their preferred condition
+#highlight-block([pH Ranges], [
+    - Mine tailings: pH 4 \~ 8 @shengoReviewPracticesManagements2021
+    - Optimum _S. pasteurii_ growth: pH 9 @okwadhaOptimumConditionsMicrobial2010@lapierreRevealingNutritionalRequirements2020
+    - Optimum urease activity: pH 8.5 @omoregieLowcostCultivationSporosarcina2019
+    - Bacteria growth reduced above pH 11 @seifanNewInsightsRole2017
+])
+
+#highlight-block([pH Changes], [
+    - Urealysis produce #ch[OH-] ions $->$ increasing pH @dejongBiomediatedSoilImprovement2010
+    - Bacteria self-correct pH to their preferred conditions @seifanNewInsightsRole2017@omoregieLowcostCultivationSporosarcina2019
+])
 
 == MICP - pH
 
 == MICP - Temperature
-- Increasing temperature increases urease activity
-    - Optimally between 20 – 37 C
-    - Activity drops drastically above 60 C, declines above 35 C
-- Temperature affect bacterial growth, and must be studied for each bacteria of interests
-- Mine tailings in Canada are mostly in cold climates
+#highlight-block([Urease Activity], [
+    - Optimally 25 - 35$degree$C @omoregieExperimentalOptimisationVarious2017@okwadhaOptimumConditionsMicrobial2010
+    - Declines above 35$degree$C @rajasekarMICPPotentialSustainable2021
+    - Denatures above 60$degree$C @alqabanyFactorsAffectingEfficiency2011
+])
+#highlight-block([Bacterial Growth], [
+    - Generally, optimal around 25 - 35$degree$C @rajasekarMICPPotentialSustainable2021
+    - But, must be studied for each bacteria of interests
+])
+#highlight-block([In Canada], [
+    Mining operations are mostly located in cold climates
+])
 
 == MICP - Medium Design
-#cols(lazy-layout: true)[
-    #table(
-        columns: (1.8fr, 0.8fr, 0.6fr),
-        table.header([*Name*], [*Cost*], [*Source*]),
+#cols(columns: (1.2fr, 1fr), gutter: 3em)[
+    #figure(
+        table(
+            columns: (1.4fr, 0.8fr),
+            inset: 0.5em,
+            stroke: none,
+            toprule(),
+            table.header([*Name*], [*Cost per Litre*]),
+            midrule(),
 
-        [Nutrient broth (NB)],
-        [USD 1.59],
-        [ @omoregieLowcostCultivationSporosarcina2019],
+            [Nutrient broth], [USD 1.59],
 
-        [Laboratory yeast extract (LG-YE)],
-        [USD 3.56],
-        [@omoregieLowcostCultivationSporosarcina2019],
+            [Laboratory yeast extract], [USD 3.56],
 
-        [Tryptic soy broth (TSB)],
-        [USD 3.68],
-        [@omoregieLowcostCultivationSporosarcina2019],
+            [Tryptic soy broth], [USD 3.68],
 
-        [Luria broth],
-        [USD 4.09],
-        [@omoregieLowcostCultivationSporosarcina2019],
+            [Luria-Bertani broth], [USD 4.09],
+
+            bottomrule(),
+        ),
+        caption: [Common Lab Grade Media @omoregieLowcostCultivationSporosarcina2019],
+    )
+    #figure(
+        table(
+            columns: (1.1fr, 0.6fr, 1fr),
+            inset: 0.5em,
+            stroke: none,
+            toprule(),
+            table.header([*Name*], [*Formula*], [*Cost per Litre*]),
+            midrule(),
+
+            [Food-grade yeast extract @omoregieLowcostCultivationSporosarcina2019],
+            [15 g/L],
+            [USD 1.59],
+
+            [Molasses @zhaoComparativeStudyDustsuppression2026],
+            [2%],
+            [USD 0.66/kg@vallevargasDesignAgroindustrialByproductsbased2024],
+
+            bottomrule(),
+        ),
+        caption: [Low-Cost Media Sample],
     )
 ][
-    #table(
-        columns: (1.8fr, 0.8fr, 0.6fr),
-        table.header([*Name / reported formulation*], [*Cost*], [*Source*]),
+    #highlight-block(
+        [
+            Key Challenges],
+        [
+            - Cost @abharianDevelopmentLowcostMICP2026
+                - Lab grade: 2,288 CAD / $"m"^3$
+                - Industrial grade: 267 CAD / $"m"^3$
+                - Up to 90% cost reduction
 
-        [Food-grade yeast extract (FG-YE), 15 g/L],
-        [USD 0.27],
-        [@omoregieLowcostCultivationSporosarcina2019],
+            - Quantity @omoregieLowcostCultivationSporosarcina2019
+                - Mine site requires tonnage
 
-        [Lactose mother liquor (LML) medium: 10% LML],
-        [],
-        [@achalLactoseMotherLiquor2009],
-
-        [Molasses-based medium: 2% molasses],
-        [],
-        [@zhaoComparativeStudyDustsuppression2026],
-
-        [Corn steep liquor (CSL)],
-        [],
-        [@BiomineralizationSustainableConstruction2015],
+            - Distance from mining site @omoregieLowcostCultivationSporosarcina2019
+                - Trucking and transport can get expensive
+        ],
     )
 ]
-
-Challenges:
-- Quantity available
-- Distance from mining site
 
 == MICP - Application Method
 #cols(lazy-layout: true)[
@@ -675,4 +710,5 @@ Will either be tested following concrete or soil testing standard, depending on 
 = Bibliography
 == Bibliography
 #show: touying-set-config.with(config-common(breakable: true))
+#show bibliography: set text(size: 12pt)
 #bibliography("references.bib", title: none, style: "vancouver")
