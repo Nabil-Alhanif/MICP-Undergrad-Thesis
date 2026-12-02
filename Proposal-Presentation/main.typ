@@ -3,6 +3,9 @@
 #import "@preview/lilaq:0.6.0" as lq
 #import "template.typ": *
 
+#show figure.caption: set text(size: 14pt)
+
+
 #show: ubc-research-theme.with(
     aspect-ratio: "16-9",
     config-common(breakable: false),
@@ -64,6 +67,9 @@
     ],
 )
 *Alternatively*
+/*
+ * mine backfill & thickened paste can be done, but rqeuires dewatering and cementation
+ */
 #cols(columns: (1fr, 1fr), gutter: 1.1em)[
 
     #highlight-block(
@@ -145,15 +151,15 @@
 #highlight-block(
     [Microbially Induced Calcite Precipitation (MICP)],
     [
-        - Catalysed by *urease* or *carbonic anhydrase* enzymes
+        - Catalysed by *urease* /*or *carbonic anhydrase* */ enzymes
         - Requires *ureolytic bacteria*
-        - Precipitations occurs due to hydrolysis of urea
     ],
     fill: palette.pale-green,
     accent: palette.accent-green,
 )
 
-#v(1em)
+#pause
+#v(2em)
 #align(center)[
     #block(
         width: auto,
@@ -191,13 +197,11 @@
         ][
             #image("assets/BioRender/MICP-Mechanism/10 - P8.png"),
         ][
-            #image("assets/BioRender/MICP-Mechanism/11 - P9.png"),
-        ][
             #image("assets/BioRender/MICP-Mechanism/12 - Final.png"),
         ]
 
-        #only("11")[
-            #place(bottom + center)[
+        #only("10")[
+            #place(bottom + center, dy: -1em)[
                 #block(
                     width: auto,
                     fill: palette.pale-orange,
@@ -216,32 +220,146 @@
 
 == MICP - Factors
 
-- Bacterial Type & Number
-    - S. pasteurii is most commonly used
-- Cementation Condition
-    - Reaction requires urea and Ca2+ ions. Different concentration gives different results
-- pH
-    - Mine tailing ranges from acidic to slighly basic pH, while S. pasteurii grows best in alkaline pH (~9).
-    - Different media has different pH
-- Temperature
-    - Temperature affects bacterial growth rate and urease activity
+#cols(columns: (1fr, 1fr), rows: (1fr, 1fr))[
+    #highlight-block(
+        [
+            Bacterial Type
+        ],
+        [
+            - Ureolytic bacteria
+            - _S. pasteurii_ as model organism
+        ],
+    )
+][
+    #highlight-block(
+        [Cementation Condition],
+        [
+            - Requires #ch[Ca2+] and urea
+            - Concentration affects precipitation @alqabanyFactorsAffectingEfficiency2011
+        ],
+        fill: palette.pale-green,
+        accent: palette.accent-green,
+    )
+    #lazy-v(1fr)
+][
+    #highlight-block(
+        [pH],
+        [
+            - Mine tailing ranges acidic to slightly basic @shengoReviewPracticesManagements2021
+            - _S. pasteurii_ grows best around pH 9
+            - Urease highest activity at pH 8.5 @omoregieLowcostCultivationSporosarcina2019
+        ],
+        fill: palette.pale-orange,
+        accent: palette.accent-orange,
+    )
+][
+    #highlight-block(
+        [Temperature],
+        [
+            - Affects bacterial growth and activity @rajasekarMICPPotentialSustainable2021
+            - Optimum urease activity at 25-35$degree$C @omoregieExperimentalOptimisationVarious2017
+        ],
+        fill: palette.pale-plum,
+        accent: palette.accent-plum,
+    )
+]
 
 == MICP - Bacterial Type
-- Requires urease enzyme
-    - Ureolytic bacteria (urease-producing) are most commonly used
-- S. pasteurii as model organism
-    - However, local bacteria is preferred:
-    - Better fit to local subsurface environment
-    - Easier permit application
+#highlight-block(
+    [
+        Ureolytic Bacteria
+    ],
+    [
+        Produced urease enzyme for urea hydrolysis
+    ],
+)
+#highlight-block(
+    [Organism Selection],
+    [
+        #v(0.5em)
+        *_S. pasteurii_* as model organism
 
+        *Local bacteria* is preferred:
+        - Better fit to local subsurface environment
+        - Easier permit application
+    ],
+    fill: palette.pale-plum,
+    accent: palette.accent-plum,
+)
 == MICP - Cementation Condition
-- Reaction: NH2-CO-NH2+3H2O+Ca2+->2NH4+ + CaCO3+ H2O
-- Requires urea and Ca2+
-- Sometimes includes nutritional media and pH buffer
-- Commonly used: 0.1 - 1 M of both urea & Ca2+
-    - Reaction is equimolar, in practice one is sometimes higher than the other
-    - No consensus on which one should have higher concentration
-- Particle distribution is more uniform at lower concentration level
+
+#cols(columns: (1.5fr, 1fr))[
+    #block(
+        width: auto,
+        fill: palette.pale-orange,
+        stroke: (4pt + palette.accent-orange),
+        inset: (x: 1em, y: 0.85em),
+    )[
+        #text(
+            [*#ch("CO(NH2)2 &+ 2H2O + Ca2+ \\ &-> CaCO3 + 2NH4+ + 2OH-")*],
+        )
+    ]
+    #highlight-block([Formulation], [
+        - Urea and #ch[Ca2+]
+        - May contain culture media + buffer
+        /*
+        - Commonly used: 0.1 - 1 M of both urea & Ca2+
+            - Reaction is equimolar, in practice one is sometimes higher than the other
+            - No consensus on which one should have higher concentration
+        - Particle distribution is more uniform at lower concentration level
+        */
+    ])
+    #highlight-block([Concentration], [
+        - Commonly varied from 0.01 - 1M
+        - May not be equimolar
+            - No consensus on which one should be higher
+        - Lower concentration $->$ more uniform precipitation
+    ])
+][
+    #figure(
+        grid(
+            rows: 2,
+            [
+                #box(
+                    //width: auto,
+                    width: 240pt,
+                    inset: 0pt,
+                    //overlay: align(left + top)[text(size: 10pt, weight: "bold", "(a)")],
+                    image("assets/250 mM MICP - Al Qabany et al.jpg"),
+                )
+                #place(
+                    rect(
+                        width: 3em,
+                        fill: white,
+                        stroke: black,
+                        align(center + horizon)[#text(size: 14pt)[0.25 M]],
+                    ),
+                    dy: -176.5pt,
+                )
+            ],
+            [
+                #box(
+                    //width: auto,
+                    width: 240pt,
+                    inset: 0pt,
+                    //overlay: align(left + top)[text(size: 10pt, weight: "bold", "(b)")],
+                    image("assets/500 mM MICP - Al Qabany et al.jpg"),
+                )
+                #place(
+                    rect(
+                        width: 3em,
+                        fill: white,
+                        stroke: black,
+                        align(center + horizon)[#text(size: 14pt)[0.5 M]],
+                    ),
+                    dy: -172pt,
+                )
+            ],
+        ),
+        caption: [#ch[Ca2+] concentration impact @alqabanyFactorsAffectingEfficiency2011],
+    )
+
+]
 
 == MICP - pH
 - Mine tailings ranges from pH 4 – 8
@@ -315,20 +433,36 @@ Challenges:
     #figure-panel(
         caption: [Schematics of injection method @harkesFixationDistributionBacterial2010],
     )[
-        #image("assets/Injection Method - Harkes et al.jpg", height: 300pt)
+        #image("assets/Injection Method - Harkes et al.jpg", height: 93%)
     ]
 ][
-    - Injection Method:
-        - Bacterial culture & cementation solution injected through the column
-        - Excess solution flushed out at regular pace
-        - Water cover throughout curing period
-    - Surface Percolation Method:
-        - Spraying or trickling bacterial suspension and cementation solution
-        - Does not require heavy machinery
-        - Limited treatment due to low soil infiltration rate
-    - Premixing Method:
-        - Bacteria premixed with soil until homogeneity is achieved
-        - May cause disturbance to local soil
+    #highlight-block(
+        [
+            Injection Method @harkesFixationDistributionBacterial2010@imranDurabilityImprovementBiocemented2022:
+        ],
+        [
+            - Solution injected through the column
+            - Water cover throughout curing period
+        ],
+    )
+    #highlight-block(
+        [Surface Percolation Method @mujahStateoftheArtReviewBiocementation2017],
+        [
+            - Spraying bacteria solution
+            - Does not require heavy machinery
+            - Depends on soil infiltration rate
+        ],
+        accent: palette.accent-green,
+        fill: palette.pale-green,
+    )
+    #highlight-block(
+        [Pre-Mixing Method @mujahStateoftheArtReviewBiocementation2017@chauhanTensileStrengthEnhancement2026],
+        [
+            - Bacteria solution pre-mixed with soil until homogeneity is achieved
+        ],
+        accent: palette.accent-orange,
+        fill: palette.pale-orange,
+    )
 ]
 
 == MICP - Application Method
@@ -336,11 +470,62 @@ Challenges:
 = Objectives
 
 == Objectives
-1. Analyse growth characteristic of different MICP-capable bacterias in different media composition
+/*
+#block(
+    width: 100%,
+    fill: palette.pale-orange,
+    stroke: (4pt + palette.accent-orange),
+    inset: (x: 1em, y: 0.85em),
+)[
+    #stack(
+        spacing: .8em,
+        text()[
+            *Analyse growth characteristic of different MICP-capable bacterias in different media*
+        ],
+        text()[
+            *Question*: What industrial media can be used to grow ureolytic bacteria?
+        ],
+        text()[
+            *Hypothesis*: Bacteria can grow in complex industrial media
+        ],
+    )
+
+]
+*/
+
+1. Analyse growth characteristic of different MICP-capable bacterias in different media
 2. Design a cementation solution that will produce good amount of MICP at a reasonable time
 3. Design a scalable application method for mine tailing cementation
 
 = Methodology
+
+== Experiments
+#highlight-block[
+    Growth characteristic in different media
+][
+    - _S. pasteurii_ as control
+    - Two environmental sample from mine site
+]
+
+#highlight-block(
+    [Cementation Condition],
+    [
+        Varies #ch[Ca2+] and urea concentration and ratio
+    ],
+    accent: palette.accent-green,
+    fill: palette.pale-green,
+)
+
+#highlight-block(
+    [Cement Analysis],
+    [
+        - Incorporation of fibres
+        - Injection vs pre-mixing + percolation method
+    ],
+    accent: palette.accent-orange,
+    fill: palette.pale-orange,
+)
+
 
 == Cell Morphology
 Samples:
@@ -404,8 +589,8 @@ Fibres:
 - Increase concrete tensile strength
 - Provide nucleation sites for bacteria & precipitation to start
 - Fibres used (for comparison):
-    - Natural jute fibre
-    - Synthetic fibre
+    - Hay
+    - Sawdust
 
 Surface percolation:
 - Soil sprayed with culture sample once a week throughout curing period (4 weeks)

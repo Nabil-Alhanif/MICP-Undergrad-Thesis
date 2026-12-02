@@ -15,6 +15,8 @@
     pale-green: rgb("EAF2ED"),
     accent-orange: rgb("#B45309"),
     pale-orange: rgb("#FFF1E6"),
+    accent-plum: rgb("6F4E7C"),
+    pale-plum: rgb("F1ECF4"),
 )
 
 // A recurring fine rule translates the thesis starter's chapter dividers
@@ -307,11 +309,20 @@
         stroke: (left: 4pt + accent, rest: 0.5pt + palette.border),
         inset: (x: 1em, y: 0.85em),
     )[
-        #stack(
-            spacing: .8em,
-            text(size: 20pt, weight: "bold", fill: accent, title),
-            text(size: 18pt, fill: palette.text-dark, body),
-        )
+        #if title != none {
+            stack(
+                spacing: .8em,
+                text(
+                    size: 20pt,
+                    weight: "bold",
+                    fill: accent.darken(30%),
+                    title,
+                ),
+                text(size: 18pt, fill: palette.text-dark, body),
+            )
+        } else {
+            text(size: 18pt, fill: palette.text-dark, body)
+        }
     ]
 }
 
