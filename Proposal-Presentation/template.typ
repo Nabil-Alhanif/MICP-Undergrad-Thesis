@@ -11,6 +11,10 @@
     text-body: rgb("#2b3542"),
     text-light: rgb("#627286"),
     border: rgb("#d8e0e8"),
+    accent-green: rgb("#2E6B4F"),
+    pale-green: rgb("EAF2ED"),
+    accent-orange: rgb("#B45309"),
+    pale-orange: rgb("#FFF1E6"),
 )
 
 // A recurring fine rule translates the thesis starter's chapter dividers
@@ -291,10 +295,15 @@
     )
 }
 
-#let highlight-block(title, body, accent: palette.primary) = {
+#let highlight-block(
+    title,
+    body,
+    accent: palette.primary,
+    fill: palette.card,
+) = {
     block(
         width: 100%,
-        fill: palette.card,
+        fill: fill,
         stroke: (left: 4pt + accent, rest: 0.5pt + palette.border),
         inset: (x: 1em, y: 0.85em),
     )[
@@ -305,7 +314,6 @@
         )
     ]
 }
-
 
 
 #let ubc-research-theme(
