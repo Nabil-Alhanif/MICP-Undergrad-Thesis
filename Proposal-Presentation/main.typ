@@ -138,7 +138,7 @@
 ]
 
 #highlight-block(
-    [Microbially Induced Calcite Precipitation],
+    [Microbially Induced Calcite Precipitation (MICP)],
     [
         - Catalysed by *urease* or *carbonic anhydrase* enzymes
         - Requires *ureolytic bacteria*
@@ -163,8 +163,52 @@
     ]
 ]
 
+== MICP - Mechanism @dejongBiomediatedSoilImprovement2010
+#figure(
+    block(width: 100%, fill: palette.card)[
+        #set std.align(center)
+        #alternatives[
+            #image("assets/BioRender/MICP-Mechanism/2 - P1.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/3 - P2.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/4 - P2-2.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/5 - P3.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/6 - P4.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/7 - P5.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/8 - P6.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/9 - P7.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/10 - P8.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/11 - P9.png"),
+        ][
+            #image("assets/BioRender/MICP-Mechanism/12 - Final.png"),
+        ]
 
-== Microbially Induced Calcite Precipitation
+        #only("11")[
+            #place(bottom + center)[
+                #block(
+                    width: auto,
+                    fill: palette.pale-orange,
+                    stroke: (4pt + palette.accent-orange),
+                    inset: (x: 1em, y: 0.85em),
+                )[
+                    #text(
+                        [Overall Reaction: *#ch("CO(NH2)2 + 2H2O + Ca2+ -> CaCO3 + 2NH4+ + 2OH-")*],
+                    )
+                ]
+            ]
+        ]
+    ],
+    caption: none,
+)
+
 
 == MICP - Factors
 
@@ -220,4 +264,5 @@
 
 = Bibliography
 == Bibliography
+#show: touying-set-config.with(config-common(breakable: true))
 #bibliography("references.bib", title: none, style: "vancouver")
