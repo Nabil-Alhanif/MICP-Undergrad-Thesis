@@ -19,8 +19,6 @@
     block(width: width, height: 2pt, fill: color)
 }
 
-
-
 // Cover: a strong thesis-style rail, generous title area, and the local UBC mark.
 #let title-slide(
     supervisor: none,
@@ -201,6 +199,113 @@
     touying-slide(self: self, main-body)
 })
 
+#let slide(title: auto, align: top, ..args) = touying-slide-wrapper(self => {
+    if title != auto {
+        self.store.title = title
+    }
+    if align != auto {
+        self.store.align = align
+    }
+
+    let header(self) = {
+        set std.align(top)
+        show: components.cell.with(inset: (x: 2em, top: 1em, bottom: 0.4em))
+        stack(
+            spacing: .8em,
+            {
+                set text(
+                    size: 28pt,
+                    weight: "semibold",
+                    fill: palette.primary,
+                )
+                if self.store.title != none {
+                    utils.call-or-display(self, self.store.title)
+                } else {
+                    utils.display-current-heading(level: 2)
+                }
+            },
+            line(length: 100%, stroke: (
+                paint: palette.primary,
+                thickness: 2pt,
+                cap: "round",
+            )),
+        )
+    }
+
+    let footer(self) = {
+        set std.align(bottom)
+        show: components.cell.with(inset: (x: 2em, y: 0.3em))
+        set text(size: 0.68em, fill: palette.text-light)
+        grid(
+            columns: (1fr, auto, 1fr),
+            if self.store.footer != none {
+                utils.call-or-display(self, self.store.footer)
+            } else { [] },
+            block(width: 22pt, height: 1.5pt, fill: palette.accent),
+            {
+                set std.align(right)
+                context text(size: 0.9em, fill: palette.text-light)[
+                    #utils.slide-counter.display() / #utils.last-slide-number
+                ]
+            },
+        )
+    }
+
+    let setting(body) = {
+        show: std.align.with(self.store.align)
+        body
+    }
+
+    self = utils.merge-dicts(
+        self,
+        config-page(header: header, footer: footer),
+    )
+    touying-slide(self: self, setting: setting, ..args)
+})
+
+#let figure-panel(caption: none, source: none, body) = {
+    let visual = block(
+        width: 100%,
+        fill: palette.card,
+        stroke: 0.5pt + palette.border,
+        inset: 0.45em,
+    )[
+        #set std.align(center)
+        #body
+    ]
+
+    show figure.caption: set text(size: 14pt)
+
+    stack(
+        spacing: 0.45em,
+        if caption != none {
+            figure(visual, caption: caption, supplement: [Figure])
+        } else {
+            visual
+        },
+        if source != none {
+            text(size: 14pt, fill: palette.text-light, source)
+        } else {
+            []
+        },
+    )
+}
+
+#let highlight-block(title, body, accent: palette.primary) = {
+    block(
+        width: 100%,
+        fill: palette.card,
+        stroke: (left: 4pt + accent, rest: 0.5pt + palette.border),
+        inset: (x: 1em, y: 0.85em),
+    )[
+        #stack(
+            spacing: .8em,
+            text(size: 20pt, weight: "bold", fill: accent, title),
+            text(size: 18pt, fill: palette.text-dark, body),
+        )
+    ]
+}
+
 
 
 #let ubc-research-theme(
@@ -210,7 +315,7 @@
     ..args,
     body,
 ) = {
-    set text(size: 20pt, fill: palette.text-body)
+    set text(size: 18pt, fill: palette.text-body)
     set heading(numbering: (..args) => none)
 
     show: touying-slides.with(
