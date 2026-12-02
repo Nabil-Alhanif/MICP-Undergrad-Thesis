@@ -1,0 +1,241 @@
+// UBC Research — a thesis-starter-inspired Touying theme.
+#import "@preview/touying:0.8.0": *
+
+#let palette = (
+    primary: rgb("#12346c"),
+    dark: rgb("#0b2147"),
+    accent: rgb("#c28a2c"),
+    bg: rgb("#ffffff"),
+    card: rgb("#f2f5f8"),
+    text-dark: rgb("#202b38"),
+    text-body: rgb("#2b3542"),
+    text-light: rgb("#627286"),
+    border: rgb("#d8e0e8"),
+)
+
+// A recurring fine rule translates the thesis starter's chapter dividers
+// into a presentation-scale navigation cue.
+#let _accent-rule(width: 52pt, color: palette.accent) = {
+    block(width: width, height: 2pt, fill: color)
+}
+
+
+
+// Cover: a strong thesis-style rail, generous title area, and the local UBC mark.
+#let title-slide(
+    supervisor: none,
+    course: none,
+    title-size: 34pt,
+) = touying-slide-wrapper(self => {
+    let info = self.info
+    self = utils.merge-dicts(
+        self,
+        config-page(header: none, footer: none, margin: 0pt),
+    )
+    let body = {
+        place(top + left, block(
+            width: 15pt,
+            height: 100%,
+            fill: palette.primary,
+        ))
+        place(
+            bottom + right,
+            dx: -2.2em,
+            dy: -1.6em,
+            image("assets/ubc-logo.svg", width: 150pt),
+        )
+        pad(left: 4.3em, right: 4em, top: 2.5em, bottom: 2.4em, {
+            set std.align(left)
+            set text(fill: palette.text-body)
+            if info.institution != none {
+                text(size: 0.9em, weight: "semibold", fill: palette.primary)[
+                    #info.institution
+                ]
+            }
+
+            v(1fr)
+            block(width: 34pt, height: 3pt, fill: palette.accent)
+            v(0.9em)
+            text(
+                size: title-size,
+                weight: "bold",
+                fill: palette.primary,
+            )[#info.title]
+            if info.subtitle != none {
+                v(0.7em)
+                text(size: 1.05em, fill: palette.text-light)[#info.subtitle]
+            }
+
+            v(1fr)
+            line(length: 100%, stroke: 0.7pt + palette.border)
+            v(0.7em)
+            grid(
+                columns: (1fr, 1fr),
+                column-gutter: 1.5em,
+                if info.author != none {
+                    stack(
+                        spacing: 0.25em,
+                        text(
+                            size: 0.9em,
+                            weight: "semibold",
+                            fill: palette.text-light,
+                        )[Presented by:],
+                        text(
+                            size: 0.9em,
+                            weight: "semibold",
+                            fill: palette.text-dark,
+                            info.author,
+                        ),
+                    )
+                } else { [] },
+                if supervisor != none {
+                    stack(
+                        spacing: 0.25em,
+                        text(
+                            size: 0.9em,
+                            weight: "semibold",
+                            fill: palette.text-light,
+                        )[Supervisor:],
+                        text(size: 0.9em, fill: palette.text-dark, supervisor),
+                    )
+                } else { [] },
+            )
+            v(0.65em)
+            grid(
+                columns: (1fr, 1fr),
+                column-gutter: 1.5em,
+                if course != none {
+                    stack(
+                        spacing: 0.25em,
+                        text(
+                            size: 0.9em,
+                            weight: "semibold",
+                            fill: palette.text-light,
+                        )[Course:],
+                        text(size: 0.9em, fill: palette.text-dark, course),
+                    )
+                } else { [] },
+                if info.date != none {
+                    stack(
+                        spacing: 0.25em,
+                        text(
+                            size: 0.9em,
+                            weight: "semibold",
+                            fill: palette.text-light,
+                        )[Date:],
+                        text(size: 0.9em, fill: palette.text-dark, info.date),
+                    )
+                } else { [] },
+            )
+        })
+    }
+    touying-slide(self: self, body)
+})
+
+// Chapter-style divider, automatically used for each level-one heading.
+#let new-section-slide(self: none, body) = touying-slide-wrapper(self => {
+    self = utils.merge-dicts(
+        self,
+        config-page(header: none, footer: none, margin: 0pt),
+    )
+    let main-body = {
+        place(top + left, block(
+            width: 15pt,
+            height: 100%,
+            fill: palette.primary,
+        ))
+
+        place(
+            right + bottom,
+            dx: -2.2em,
+            dy: -1.6em,
+            image("assets/ubc-logo.svg", height: 260pt),
+        )
+
+        pad(
+            left: 2.6cm,
+            right: 2.6cm,
+            top: 3cm,
+            bottom: 3.5cm,
+            {
+                set std.align(left)
+                //v(3.5cm)
+
+                line(length: 100%, stroke: (
+                    paint: palette.primary,
+                    thickness: 2pt,
+                    cap: "round",
+                ))
+
+                // Chapter number and title on one line
+                grid(
+                    columns: (auto, 1fr),
+                    column-gutter: 1.2cm,
+                    align: (right + horizon, left + horizon),
+                    text(
+                        size: 64pt,
+                        weight: "bold",
+                        fill: palette.primary,
+                    )[#utils.display-current-heading-number(
+                        level: 1,
+                        numbering: "01",
+                    )],
+                    text(
+                        size: 34pt,
+                        weight: "semibold",
+                        fill: palette.primary,
+                    )[#utils.display-current-heading(
+                        level: 1,
+                        numbered: false,
+                    )],
+                )
+
+                line(length: 100%, stroke: (
+                    paint: palette.primary,
+                    thickness: 2pt,
+                    cap: "round",
+                ))
+            },
+        )
+    }
+    touying-slide(self: self, main-body)
+})
+
+
+
+#let ubc-research-theme(
+    aspect-ratio: "16-9",
+    align: horizon,
+    footer: none,
+    ..args,
+    body,
+) = {
+    set text(size: 20pt, fill: palette.text-body)
+    set heading(numbering: (..args) => none)
+
+    show: touying-slides.with(
+        config-page(
+            ..utils.page-args-from-aspect-ratio(aspect-ratio),
+            fill: palette.bg,
+            margin: (top: 4.2em, bottom: 1.7em, x: 2em),
+        ),
+        config-common(
+            slide-fn: slide,
+            new-section-slide-fn: new-section-slide,
+        ),
+        config-methods(alert: utils.alert-with-primary-color),
+        config-colors(
+            primary: palette.primary,
+            neutral-lightest: palette.bg,
+            neutral-darkest: palette.text-dark,
+        ),
+        config-store(
+            title: none,
+            align: align,
+            footer: footer,
+        ),
+        ..args,
+    )
+    body
+}
+
