@@ -86,7 +86,7 @@
             bottom + right,
             dx: -2.2em,
             dy: -1.6em,
-            image("assets/ubc-logo.svg", width: 150pt),
+            image("assets/ubc-logo.svg", height: 160pt),
         )
         pad(left: 4.3em, right: 4em, top: 2.5em, bottom: 2.4em, {
             set std.align(left)
@@ -97,7 +97,6 @@
                 ]
             }
 
-            v(1fr)
             block(width: 34pt, height: 3pt, fill: palette.accent)
             v(0.9em)
             text(
@@ -110,7 +109,6 @@
                 text(size: 1.05em, fill: palette.text-light)[#info.subtitle]
             }
 
-            v(1fr)
             line(length: 100%, stroke: 0.7pt + palette.border)
             v(0.7em)
             grid(
