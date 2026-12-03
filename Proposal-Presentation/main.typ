@@ -41,14 +41,14 @@
 #cols(columns: (2.5fr, 2fr), gutter: 1.1em)[
     #align(horizon)[
         #figure-panel(
-            caption: [Conventional Tailing Facility in the Andes @cacciuttoloSocioEnvironmentalRisksLinked2023],
+            caption: [Conventional Tailing Facility in the Andes@cacciuttoloSocioEnvironmentalRisksLinked2023],
         )[
             #image("assets/Tailing Pond - Cacciuttolo et al.png")
         ]
     ]
 ][
 
-    Waste materials from mining @edrakiDesigningMineTailings2014@cacciuttoloSocioEnvironmentalRisksLinked2023:
+    Waste materials from mining@edrakiDesigningMineTailings2014@cacciuttoloSocioEnvironmentalRisksLinked2023:
     - Fine grained rocks
     - Soil
     - Silts
@@ -56,14 +56,14 @@
 
     #highlight-block(
         "8.85 Billion Tonnes",
-        [Total tailing produced in 2016 @bakerCHAPTERIIMINE],
+        [Total tailing produced in 2016@bakerCHAPTERIIMINE],
     )
 
     #highlight-block(
         [Tailing from copper mining],
         [
-            - 95-99% of all processed ore @edrakiDesigningMineTailings2014
-            - *50%* of global tailing production @bakerCHAPTERIIMINE
+            - 95-99% of all processed ore@edrakiDesigningMineTailings2014
+            - *50%* of global tailing production@bakerCHAPTERIIMINE
         ],
     )
 
@@ -75,7 +75,7 @@
      * Waste stored as a slurry
      */
     // Focus on the main points
-    [Tailing Pond @shengoReviewPracticesManagements2021],
+    [Tailing Pond@shengoReviewPracticesManagements2021],
     [
         - Slurry stored in dams
         - Particles retained through settling
@@ -89,7 +89,7 @@
 #cols(columns: (1fr, 1fr), gutter: 1.1em)[
 
     #highlight-block(
-        [Mine Backfill @shengoReviewPracticesManagements2021],
+        [Mine Backfill@shengoReviewPracticesManagements2021],
         [
             - Deslimed, mixed with cement
             - Transported underground as support for mine structures
@@ -99,7 +99,7 @@
     )
 ][
     #highlight-block(
-        [Thickened Paste @shengoReviewPracticesManagements2021@martinezReutilizationRecyclingReprocessing],
+        [Thickened Paste@shengoReviewPracticesManagements2021@martinezReutilizationRecyclingReprocessing],
         [
             - De-watered
             - Thickened into paste
@@ -125,7 +125,7 @@
 ][
     #block()[
         #figure-panel(
-            caption: [Wind erosion on dried mine tailing site @valenzuelatDustSuppressantTreatments2014],
+            caption: [Wind erosion on dried mine tailing site@valenzuelatDustSuppressantTreatments2014],
         )[
             #image("assets/Tailing Wind Erosion - Valenzuela et al.png")
         ]
@@ -158,8 +158,8 @@
     #text(
         size: 18pt,
         fill: palette.primary,
-        [*Formation* and *Deposition* of calcium carbonate (#ch("CaCO3")) on a surface @BiomineralizationSustainableConstruction2015
-            - Transforms sandy particulates to coarser aggregates @BioMediatedGroundImprovement@imranDurabilityImprovementBiocemented2022
+        [*Formation* and *Deposition* of calcium carbonate (#ch("CaCO3")) on a surface@BiomineralizationSustainableConstruction2015
+            - Transforms sandy particulates to coarser aggregates@BioMediatedGroundImprovement@imranDurabilityImprovementBiocemented2022
         ],
     )
 ]
@@ -190,7 +190,7 @@
     ]
 ]
 
-== MICP - Mechanism @dejongBiomediatedSoilImprovement2010
+== MICP - Mechanism@dejongBiomediatedSoilImprovement2010
 #figure(
     block(width: 100%, fill: palette.card)[
         #set std.align(center)
@@ -251,7 +251,7 @@
         [Cementation Condition],
         [
             - Requires #ch[Ca^2+] and urea
-            - Concentration affects precipitation @alqabanyFactorsAffectingEfficiency2011
+            - Concentration affects precipitation@alqabanyFactorsAffectingEfficiency2011
         ],
         fill: palette.pale-green,
         accent: palette.accent-green,
@@ -261,7 +261,7 @@
     #highlight-block(
         [pH],
         [
-            - Mine tailing ranges acidic to slightly basic @shengoReviewPracticesManagements2021
+            - Mine tailing ranges acidic to slightly basic@shengoReviewPracticesManagements2021
             - _S. pasteurii_ grows best at pH 9 @okwadhaOptimumConditionsMicrobial2010@lapierreRevealingNutritionalRequirements2020
             - Urease highest activity at pH 8.5 @omoregieLowcostCultivationSporosarcina2019
         ],
@@ -272,7 +272,7 @@
     #highlight-block(
         [Temperature],
         [
-            - Affects bacterial growth and activity @rajasekarMICPPotentialSustainable2021
+            - Affects bacterial growth and activity@rajasekarMICPPotentialSustainable2021
             - Optimum urease activity at 25-35$degree$C @omoregieExperimentalOptimisationVarious2017
         ],
         fill: palette.pale-plum,
@@ -283,7 +283,7 @@
 == MICP - Bacterial Type
 #highlight-block(
     [
-        Ureolytic Bacteria @BiomineralizationSustainableConstruction2015
+        Ureolytic Bacteria@BiomineralizationSustainableConstruction2015
     ],
     [
         Produced urease enzyme for urea hydrolysis
@@ -295,7 +295,7 @@
         #v(0.5em)
         *_S. pasteurii_* as model organism
 
-        *Local bacteria* is preferred @dejongBiogeochemicalProcessesGeotechnical2013a:
+        *Local bacteria* is preferred@dejongBiogeochemicalProcessesGeotechnical2013a:
         - Better fit to local subsurface environment
         - Easier permit application
     ],
@@ -327,7 +327,7 @@
             - Commonly varied from 0.01 - 1M
             - May not be equimolar
                 - No consensus on which one should be higher
-            - Lower concentration $->$ more uniform precipitation @alqabanyFactorsAffectingEfficiency2011
+            - Lower concentration $->$ more uniform precipitation@alqabanyFactorsAffectingEfficiency2011
         ],
         fill: palette.pale-green,
         accent: palette.accent-green,
@@ -373,7 +373,7 @@
                 )
             ],
         ),
-        caption: [#ch[Ca^2+] concentration impact @alqabanyFactorsAffectingEfficiency2011],
+        caption: [#ch[Ca^2+] concentration impact@alqabanyFactorsAffectingEfficiency2011],
     )
 
 ]
@@ -389,8 +389,8 @@
 #highlight-block(
     [pH Changes],
     [
-        - Urealysis produce #ch[OH-] ions $->$ increasing pH @dejongBiomediatedSoilImprovement2010
-        - Bacteria self-correct pH to their preferred conditions @seifanNewInsightsRole2017@omoregieLowcostCultivationSporosarcina2019
+        - Urealysis produce #ch[OH-] ions $->$ increasing pH@dejongBiomediatedSoilImprovement2010
+        - Bacteria self-correct pH to their preferred conditions@seifanNewInsightsRole2017@omoregieLowcostCultivationSporosarcina2019
     ],
     fill: palette.pale-green,
     accent: palette.accent-green,
@@ -455,7 +455,7 @@
 #highlight-block(
     [In Canada],
     [
-        Mining operations are mostly located in cold climates @halabiAddressingSpecificSafety2022
+        Mining operations are mostly located in cold climates@halabiAddressingSpecificSafety2022
     ],
     fill: palette.pale-plum,
     accent: palette.accent-orange,
@@ -482,7 +482,7 @@
 
             bottomrule(),
         ),
-        caption: [Common Lab Grade Media @omoregieLowcostCultivationSporosarcina2019],
+        caption: [Common Lab Grade Media@omoregieLowcostCultivationSporosarcina2019],
     )
     #figure(
         table(
@@ -493,11 +493,11 @@
             table.header([*Name*], [*Formula*], [*Cost*]),
             midrule(),
 
-            [Food-grade yeast extract @omoregieLowcostCultivationSporosarcina2019],
+            [Food-grade yeast extract@omoregieLowcostCultivationSporosarcina2019],
             [15 g/L],
             [USD 1.59],
 
-            [Molasses @zhaoComparativeStudyDustsuppression2026],
+            [Molasses@zhaoComparativeStudyDustsuppression2026],
             [2%],
             [USD 0.66 / kg],
 
@@ -510,15 +510,15 @@
         [
             Key Challenges],
         [
-            - Cost @abharianDevelopmentLowcostMICP2026
+            - Cost@abharianDevelopmentLowcostMICP2026
                 - Lab grade: 2,288 CAD / $"m"^3$
                 - Industrial grade: 267 CAD / $"m"^3$
                 - Up to 90% cost reduction
 
-            - Quantity @omoregieLowcostCultivationSporosarcina2019
+            - Quantity@omoregieLowcostCultivationSporosarcina2019
                 - Mine site requires tonnage
 
-            - Distance from mining site @omoregieLowcostCultivationSporosarcina2019
+            - Distance from mining site@omoregieLowcostCultivationSporosarcina2019
                 - Trucking and transport can get expensive
         ],
     )
@@ -527,14 +527,14 @@
 == MICP - Application Method
 #cols(lazy-layout: true)[
     #figure-panel(
-        caption: [Schematics of injection method @harkesFixationDistributionBacterial2010],
+        caption: [Schematics of injection method@harkesFixationDistributionBacterial2010],
     )[
         #image("assets/Injection Method - Harkes et al.jpg", height: 93%)
     ]
 ][
     #highlight-block(
         [
-            Injection Method @harkesFixationDistributionBacterial2010@imranDurabilityImprovementBiocemented2022
+            Injection Method@harkesFixationDistributionBacterial2010@imranDurabilityImprovementBiocemented2022
         ],
         [
             - Solution injected through the column
@@ -542,7 +542,7 @@
         ],
     )
     #highlight-block(
-        [Surface Percolation Method @mujahStateoftheArtReviewBiocementation2017],
+        [Surface Percolation Method@mujahStateoftheArtReviewBiocementation2017],
         [
             - Spraying bacteria solution
             - Does not require heavy machinery
@@ -552,7 +552,7 @@
         fill: palette.pale-green,
     )
     #highlight-block(
-        [Pre-Mixing Method @mujahStateoftheArtReviewBiocementation2017@chauhanTensileStrengthEnhancement2026],
+        [Pre-Mixing Method@mujahStateoftheArtReviewBiocementation2017@chauhanTensileStrengthEnhancement2026],
         [
             - Bacteria solution pre-mixed with soil until homogeneity is achieved
         ],
@@ -567,7 +567,7 @@
     #align(center)[
         #figure(
             image("assets/Cement Column - Al Qabany et al.jpg", height: 80%),
-            caption: [MICP cement column sample @alqabanyFactorsAffectingEfficiency2011],
+            caption: [MICP cement column sample@alqabanyFactorsAffectingEfficiency2011],
         )
     ]
 ][
@@ -577,7 +577,7 @@
                 "assets/Large Scale MICP - Van Paassen et al.png",
                 height: 80%,
             ),
-            caption: [Large scale MICP application @BioMediatedGroundImprovement],
+            caption: [Large scale MICP application@BioMediatedGroundImprovement],
         ) <fig-large-scale-micp---van-paassen-et-al>
     ]
 ]
@@ -656,14 +656,14 @@
     #highlight-block(
         none,
         [
-            Gram staining for cell morphotyping @smithGramStainProtocols2019
+            Gram staining for cell morphotyping@smithGramStainProtocols2019
 
             #v(1em)
             #figure(
                 image(
                     "assets/Gram Staining Sample - Smith et al.png",
                 ),
-                caption: [Example of gram staining @smithGramStainProtocols2019],
+                caption: [Example of gram staining@smithGramStainProtocols2019],
             )
         ],
     )
@@ -684,9 +684,9 @@
         [Additional Compounds],
         [
             - Urea
-            - Nickel & trace elements (as cofactor) @lapierreRevealingNutritionalRequirements2020
+            - Nickel & trace elements (as cofactor)@lapierreRevealingNutritionalRequirements2020
             - Nutrient broth
-            - Buffer/salts @lapierreRevealingNutritionalRequirements2020
+            - Buffer/salts@lapierreRevealingNutritionalRequirements2020
         ],
         fill: palette.pale-orange,
         accent: palette.accent-orange,
@@ -701,7 +701,7 @@
 
         - Urease Activity:
             - Conductivity Reading
-            - Converted to urease activity based on calibration curve @zhaoComparativeStudyDustsuppression2026
+            - Converted to urease activity based on calibration curve@zhaoComparativeStudyDustsuppression2026
         #lazy-v(1fr)
     ])
 ]
@@ -741,7 +741,7 @@
     )
 ][
     #highlight-block([Conductivity Meter], [
-        - Change in conductivity measured over 5 minutes @zhaoComparativeStudyDustsuppression2026@omoregieLowcostCultivationSporosarcina2019
+        - Change in conductivity measured over 5 minutes@zhaoComparativeStudyDustsuppression2026@omoregieLowcostCultivationSporosarcina2019
         - Calibration curve obtained from literature and urease enzyme standard
     ])
 
@@ -768,10 +768,10 @@
     #highlight-block(
         [Measurement],
         [
-            - Solution incubated for 1 week with shaking @imranDurabilityImprovementBiocemented2022
+            - Solution incubated for 1 week with shaking@imranDurabilityImprovementBiocemented2022
             - Filtered through microfilter
             - Mass recorded before and after acid-wash
-            - Change in mass is the #ch[CaCO3] content @zhaoComparativeStudyDustsuppression2026
+            - Change in mass is the #ch[CaCO3] content@zhaoComparativeStudyDustsuppression2026
         ],
         fill: palette.pale-green,
         accent: palette.accent-green,
@@ -790,13 +790,13 @@
 #cols(lazy-layout: true)[
     #highlight-block(
         [Control],
-        [Injection method @imranDurabilityImprovementBiocemented2022],
+        [Injection method@imranDurabilityImprovementBiocemented2022],
     )
 ][
     #highlight-block(
         [Tested],
         [
-            Fibres pre-mixing + surface percolation @chauhanTensileStrengthEnhancement2026
+            Fibres pre-mixing + surface percolation@chauhanTensileStrengthEnhancement2026
         ],
         fill: palette.pale-orange,
         accent: palette.accent-orange,
@@ -807,8 +807,8 @@
 #highlight-block(
     [Fibres],
     [
-        - Increase concrete tensile strength @pongenBiomineralizingBacteriaSelf2026
-        - Provide nucleation sites for bacteria & precipitation to start @chauhanTensileStrengthEnhancement2026
+        - Increase concrete tensile strength@pongenBiomineralizingBacteriaSelf2026
+        - Provide nucleation sites for bacteria & precipitation to start@chauhanTensileStrengthEnhancement2026
         - Fibres used (for comparison):
             - Hay
             - Sawdust
@@ -823,7 +823,7 @@
     [Surface Percolation],
     [
         - Soil sprayed with culture sample once a week throughout curing period (4 weeks)
-        - To test the impact of repeated application and self-healing properties of MICP @ahmedDoesBiologicalSelfhealing2026
+        - To test the impact of repeated application and self-healing properties of MICP@ahmedDoesBiologicalSelfhealing2026
     ],
     fill: palette.pale-plum,
     accent: palette.accent-plum,
@@ -837,13 +837,13 @@
         Casted as cylinders
 
         *Measurements*:
-        - Calcium carbonate content @zhaoComparativeStudyDustsuppression2026
+        - Calcium carbonate content@zhaoComparativeStudyDustsuppression2026
             - Acid wash method
         - Compression strength
         - Tensile strength
 
         *Method*:
-        - Tested following concrete or soil standard @chauhanTensileStrengthEnhancement2026
+        - Tested following concrete or soil standard@chauhanTensileStrengthEnhancement2026
         - To be determined based on post-treatment characteristic
     ])
 ][
@@ -1135,6 +1135,14 @@
 - Preliminary results show quantifiable urease activity and visible calcite precipitation
 
 == Implementation
+#v(-1em)
+
+#figure(
+    image(
+        "assets/BioRender/Mine Tailing Management Method/3 - Updated Method.png",
+    ),
+    caption: [Mine tailing management system, adapted from Martinez, 2019 @martinezReutilizationRecyclingReprocessing. Made with BioRender AI],
+)
 
 = Bibliography & Acknowledgement
 == Acknowledgement
@@ -1146,7 +1154,7 @@
 ])
 
 #highlight-block([BioRender], [
-    BioRender is used to create figure rendering in this document
+    BioRender is used to create figure and rendering in this document
 ])
 == Bibliography
 #show: touying-set-config.with(config-common(breakable: true))
