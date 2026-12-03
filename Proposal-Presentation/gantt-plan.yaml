@@ -1,0 +1,67 @@
+show-today: false
+headers:
+  - month
+
+start: 2026-12-01
+end: 2027-04-30
+
+tasks:
+  - name: Proposal and writing
+    subtasks:
+      - name: Complete proposal
+        start: 2026-12-01
+        end: 2026-12-31
+      - name: Report writing
+        start: 2027-03-01
+        end: 2027-04-30
+
+  - name: Microbiology and media
+    subtasks:
+      - name: Obtain medium compositions
+        start: 2026-12-01
+        end: 2026-12-31
+      - name: Passage the bacteria
+        start: 2026-12-01
+        end: 2026-12-31
+      - name: Bacterial staining — flexible window
+        start: 2026-12-01
+        end: 2027-04-30
+      - name: Growth characteristics on microplate reader
+        start: 2027-01-01
+        end: 2027-01-31
+
+  - name: Measurement methods
+    subtasks:
+      - name: Calibrate nanodrop
+        start: 2026-12-01
+        end: 2026-12-31
+      - name: Test setup for measuring cementation solution
+        start: 2027-01-01
+        end: 2027-01-31
+      - name: Test cementation solution
+        start: 2027-01-01
+        end: 2027-01-31
+      - name: Immersion method on all samples
+        start: 2027-02-01
+        end: 2027-02-28
+      - name: Set up automated surface percolation
+        start: 2027-02-01
+        end: 2027-02-28
+
+  - name: Cementation and analysis
+    subtasks:
+      - name: Concrete trial by hand
+        start: 2027-02-01
+        end: 2027-02-28
+      - name: Make curing chamber
+        start: 2027-02-01
+        end: 2027-02-28
+      - name: Bleed for cement making
+        start: 2027-03-01
+        end: 2027-03-31
+      - name: Cement analysis
+        start: 2027-03-01
+        end: 2027-03-31
+      - name: Data analysis
+        start: 2027-03-01
+        end: 2027-03-31

@@ -10,6 +10,9 @@
 #import "@preview/embiggen:0.0.1": *
 #import "@preview/booktabs:0.0.4": *
 
+#import "@preview/gantty:0.5.1": gantt
+
+
 #import "template.typ": *
 
 #show figure.where(kind: image): set text(size: 14pt)
@@ -223,7 +226,7 @@
                     inset: (x: 1em, y: 0.85em),
                 )[
                     #text(
-                        [Overall Reaction: *#ch("CO(NH2)2 + 2H2O + Ca2+ -> CaCO3 + 2NH4+ + 2OH-")*],
+                        [Overall Reaction: *#ch("CO(NH2)2 + 2H2O + Ca^2+ -> CaCO3 + 2NH4+ + 2OH-")*],
                     )
                 ]
             ]
@@ -248,7 +251,7 @@
     #highlight-block(
         [Cementation Condition],
         [
-            - Requires #ch[Ca2+] and urea
+            - Requires #ch[Ca^2+] and urea
             - Concentration affects precipitation @alqabanyFactorsAffectingEfficiency2011
         ],
         fill: palette.pale-green,
@@ -311,12 +314,12 @@
             inset: (x: 1em, y: 0.85em),
         )[
             #text(
-                [*#ch("CO(NH2)2 &+ 2H2O + Ca2+ \\ &-> CaCO3 + 2NH4+ + 2OH-")*],
+                [*#ch("CO(NH2)2 &+ 2H2O + Ca^2+ \\ &-> CaCO3 + 2NH4+ + 2OH-")*],
             )
         ]
     ]
     #highlight-block([Formulation], [
-        - Urea and #ch[Ca2+]
+        - Urea and #ch[Ca^2+]
         - May contain culture media + buffer
     ])
     #highlight-block([Concentration], [
@@ -366,7 +369,7 @@
                 )
             ],
         ),
-        caption: [#ch[Ca2+] concentration impact @alqabanyFactorsAffectingEfficiency2011],
+        caption: [#ch[Ca^2+] concentration impact @alqabanyFactorsAffectingEfficiency2011],
     )
 
 ]
@@ -546,7 +549,7 @@
 #highlight-block(
     [Cementation Condition],
     [
-        Varies #ch[Ca2+] and urea concentration and ratio
+        Varies #ch[Ca^2+] and urea concentration and ratio
     ],
     accent: palette.accent-green,
     fill: palette.pale-green,
@@ -682,7 +685,7 @@
 #cols(columns: (1.5fr, 1fr))[
     #highlight-block([Central Composite Design], [
         - Urea level (0.25 - 0.75 M)
-        - Ca2+ level (0.25 - 0.75 M)
+        - #ch[Ca^2+] level (0.25 - 0.75 M)
         - Buffer (with or without)
     ])
     #highlight-block(
@@ -707,32 +710,78 @@
 ]
 
 == Application
-Control: injection method
+#cols(lazy-layout: true)[
+    #highlight-block(
+        [Control],
+        [Injection method @imranDurabilityImprovementBiocemented2022],
+    )
+][
+    #highlight-block(
+        [Tested],
+        [
+            Fibres pre-mixing + surface percolation @chauhanTensileStrengthEnhancement2026
+        ],
+        fill: palette.pale-orange,
+        accent: palette.accent-orange,
+    )
+]
+#v(-0.5em)
 
-Tested: fibres pre-mixing + surface percolation method
+#highlight-block(
+    [Fibres],
+    [
+        - Increase concrete tensile strength @pongenBiomineralizingBacteriaSelf2026
+        - Provide nucleation sites for bacteria & precipitation to start @chauhanTensileStrengthEnhancement2026
+        - Fibres used (for comparison):
+            - Hay
+            - Sawdust
+    ],
+    fill: palette.pale-green,
+    accent: palette.accent-green,
+)
 
-Fibres:
-- Increase concrete tensile strength
-- Provide nucleation sites for bacteria & precipitation to start
-- Fibres used (for comparison):
-    - Hay
-    - Sawdust
+#v(-0.5em)
 
-Surface percolation:
-- Soil sprayed with culture sample once a week throughout curing period (4 weeks)
-- To test the impact of repeated application and self-healing properties of MICP
+#highlight-block(
+    [Surface Percolation],
+    [
+        - Soil sprayed with culture sample once a week throughout curing period (4 weeks)
+        - To test the impact of repeated application and self-healing properties of MICP @ahmedDoesBiologicalSelfhealing2026
+    ],
+    fill: palette.pale-plum,
+    accent: palette.accent-plum,
+)
 
 == Cement Analysis
 
-Casted in regular cylinder (7.5 cm diameter, 15 cm height)
+#cols(columns: (1.4fr, 1fr))[
+    #highlight-block([Testing], [
+        #v(0.5em)
+        Casted as cylinders
 
-Testing:
-- Calcium carbonate content
-    - Acid wash method
-- Compression strength
-- Tensile strength
+        *Measurements*:
+        - Calcium carbonate content @zhaoComparativeStudyDustsuppression2026
+            - Acid wash method
+        - Compression strength
+        - Tensile strength
 
-Will either be tested following concrete or soil testing standard, depending on characteristic after treatment
+        *Method*:
+        - Tested following concrete or soil standard @chauhanTensileStrengthEnhancement2026
+        - To be determined based on post-treatment characteristic
+    ])
+][
+    #cols(lazy-layout: true)[
+        #figure(
+            image("assets/BioRender/Testing Method/5 - Tensile.png"),
+            caption: [Test setup - Tensile],
+        )
+    ][
+        #figure(
+            image("assets/BioRender/Testing Method/6 - Compression.png"),
+            caption: [Test setup - Compression],
+        )
+    ]
+]
 
 = Preliminary Work
 
@@ -746,45 +795,130 @@ Will either be tested following concrete or soil testing standard, depending on 
 #let e2 = (0.16, 0.16, 0.21, 0.22, 0.27, 0.48, 0.98, 1.95, 3.45)
 #let ctrl = (0, 0, 0.02, 0.04, 0.02, 0.02, 0.02, 0.01, 0.02)
 
-#lq.diagram(
-    title: [Growth Rate],
-    xlabel: [Time (hr)],
-    ylabel: [OD600 (AU)],
-    //yaxis: lq.yaxis(max: 4.5),
+#figure(
+    lq.diagram(
+        //title: [Growth Rate],
+        xlabel: [Time (hr)],
+        ylabel: [OD600 (AU)],
+        width: 24cm,
+        height: 10cm,
+        grid: none,
+        legend: (position: top + left),
 
-    lq.plot(xs, sp, label: [Sp], color: rgb("#d95319")),
-    lq.plot(xs, e1, label: [E1], color: gray),
-    lq.plot(xs, e2, label: [E2], color: rgb("#e8b212")),
-    lq.plot(xs, ctrl, label: [Control], color: blue),
+        lq.plot(
+            xs,
+            sp,
+            label: [_S. pasteurii_],
+            color: rgb("#d95319"),
+            stroke: 2pt,
+            mark-size: 12pt,
+        ),
+        lq.plot(
+            xs,
+            e1,
+            label: [Environmental Sample 1],
+            color: gray,
+            stroke: 2pt,
+            mark-size: 12pt,
+        ),
+        lq.plot(
+            xs,
+            e2,
+            label: [Environmental Sample 2],
+            color: rgb("#e8b212"),
+            stroke: 2pt,
+            mark-size: 12pt,
+        ),
+        lq.plot(
+            xs,
+            ctrl,
+            label: [Control],
+            color: blue,
+            stroke: 2pt,
+            mark-size: 12pt,
+        ),
+    ),
+    caption: [OD600 measurements of culture grown in LB media],
 )
 
 == Urease Activity
 
-#table(
-    columns: (1.5fr, 1fr, 1.8fr),
-    align: center,
-    table.header([*Type*], [*OD600*], [*Urease Activity (mM/min)*]),
-    [*S. pasteurii*], [0.52], [0.24],
-    [*Environmental sample 1*], [1.35], [1.56],
-    [*Environmental sample 2*], [0.98], [0.13],
-    [*Control*], [0.02], [0.02],
+#figure(
+    table(
+        columns: (1.5fr, 1fr, 1.8fr),
+        inset: 0.5em,
+        stroke: none,
+        toprule(),
+        table.header([*Type*], [*OD600*], [*Urease Activity (mM/min)*]),
+        midrule(), [*S. pasteurii*], [0.52],
+        [0.24], [*Environmental sample 1*], [1.35],
+        [1.56], [*Environmental sample 2*], [0.98],
+        [0.13], [*Control*], [0.02],
+        [0.02],
+
+        bottomrule(),
+    ),
+    caption: [Preliminary Measured Urease Activity],
 )
+
+#highlight-block(
+    [
+        Additional Observation
+    ],
+    [
+        After experiment, solution was kept for 5 more days.
+
+        It is observed that:
+        - Conductivity values had returned to its initial value
+        - I hypothesise that conductivity reading forms an inverse parabola
+    ],
+)
+
 
 == Calcite Precipitation
 
-#cols(lazy-layout: true)[
-    #figure()[
-        #image("assets/Prelim-Results/early-precipitate-1.webp")
-    ]
+#cols(columns: (1fr, 1fr))[
+    #figure(
+        block(width: 100%, height: 90%, clip: true, {
+            move(
+                dy: -1cm,
+                image(
+                    "assets/Prelim-Results/early-precipitate-1.webp",
+                    width: 100%,
+                    height: 150%,
+                    fit: "cover",
+                ),
+            )
+        }),
+        caption: [asfdasd],
+    )
+
 ][
-    #figure()[
-        #image("assets/Prelim-Results/early-precipitate-2.webp")
-    ]
+    #figure(
+        block(width: 100%, height: 90%, clip: true, move(
+            dy: -1cm,
+            image(
+                "assets/Prelim-Results/early-precipitate-2.webp",
+                width: 100%,
+                height: 150%,
+                fit: "cover",
+            ),
+        )),
+        caption: [asfdasd],
+    )
+
 ]
+
+#marker-circle(dx: 6.1cm, dy: 6.0cm, d: 2.5cm, stroke: 5pt)
+#marker-arrow(dx: 20cm, dy: 11cm, angle: -45deg)
+#marker-arrow(dx: 18cm, dy: 10cm, angle: -45deg)
+#marker-arrow(dx: 25cm, dy: 7cm, angle: -90deg)
 
 = Planned Activities
 
 == Timeline
+#gantt(yaml("gantt-plan.yaml"))
+adfasd
 
 = Summaries
 
