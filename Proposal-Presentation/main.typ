@@ -10,8 +10,7 @@
 #import "@preview/embiggen:0.0.1": *
 #import "@preview/booktabs:0.0.4": *
 
-#import "@preview/gantty:0.5.1": gantt
-
+#import "@preview/timeliney:0.4.0"
 
 #import "template.typ": *
 
@@ -322,12 +321,17 @@
         - Urea and #ch[Ca^2+]
         - May contain culture media + buffer
     ])
-    #highlight-block([Concentration], [
-        - Commonly varied from 0.01 - 1M
-        - May not be equimolar
-            - No consensus on which one should be higher
-        - Lower concentration $->$ more uniform precipitation @alqabanyFactorsAffectingEfficiency2011
-    ])
+    #highlight-block(
+        [Concentration],
+        [
+            - Commonly varied from 0.01 - 1M
+            - May not be equimolar
+                - No consensus on which one should be higher
+            - Lower concentration $->$ more uniform precipitation @alqabanyFactorsAffectingEfficiency2011
+        ],
+        fill: palette.pale-green,
+        accent: palette.accent-green,
+    )
 ][
     #figure(
         grid(
@@ -382,10 +386,15 @@
     - Bacteria growth reduced above pH 11 @seifanNewInsightsRole2017
 ])
 
-#highlight-block([pH Changes], [
-    - Urealysis produce #ch[OH-] ions $->$ increasing pH @dejongBiomediatedSoilImprovement2010
-    - Bacteria self-correct pH to their preferred conditions @seifanNewInsightsRole2017@omoregieLowcostCultivationSporosarcina2019
-])
+#highlight-block(
+    [pH Changes],
+    [
+        - Urealysis produce #ch[OH-] ions $->$ increasing pH @dejongBiomediatedSoilImprovement2010
+        - Bacteria self-correct pH to their preferred conditions @seifanNewInsightsRole2017@omoregieLowcostCultivationSporosarcina2019
+    ],
+    fill: palette.pale-green,
+    accent: palette.accent-green,
+)
 
 == MICP - pH
 
@@ -395,13 +404,23 @@
     - Declines above 35$degree$C @rajasekarMICPPotentialSustainable2021
     - Denatures above 60$degree$C @alqabanyFactorsAffectingEfficiency2011
 ])
-#highlight-block([Bacterial Growth], [
-    - Generally, optimal around 25 - 35$degree$C @rajasekarMICPPotentialSustainable2021
-    - But, must be studied for each bacteria of interests
-])
-#highlight-block([In Canada], [
-    Mining operations are mostly located in cold climates
-])
+#highlight-block(
+    [Bacterial Growth],
+    [
+        - Generally, optimal around 25 - 35$degree$C @rajasekarMICPPotentialSustainable2021
+        - But, must be studied for each bacteria of interests
+    ],
+    fill: palette.pale-green,
+    accent: palette.accent-green,
+)
+#highlight-block(
+    [In Canada],
+    [
+        Mining operations are mostly located in cold climates @halabiAddressingSpecificSafety2022
+    ],
+    fill: palette.pale-plum,
+    accent: palette.accent-orange,
+)
 
 == MICP - Medium Design
 #cols(columns: (1.2fr, 1fr), gutter: 3em)[
@@ -917,18 +936,145 @@
 = Planned Activities
 
 == Timeline
-#gantt(yaml("gantt-plan.yaml"))
-adfasd
+#align(center)[
+    #block(width: 26cm)[
+        #set text(size: 14pt)
+
+        #timeliney.timeline(
+            spacing: 4pt,
+            heading-spacing: 5pt,
+            show-grid: "x",
+            line-style: (stroke: 3pt + palette.primary),
+            cell-line-style: (stroke: 0.5pt + palette.border),
+            {
+                import timeliney: *
+
+                // One chart unit per month: Dec 2026 through Apr 2027.
+                headerline(group(
+                    ([*Dec 2026*], 1),
+                    ([*Jan 2027*], 1),
+                    ([*Feb 2027*], 1),
+                    ([*Mar 2027*], 1),
+                    ([*Apr 2027*], 1),
+                ))
+
+                taskgroup(
+                    title: [*Thesis Writing*],
+                    content: text(8pt, white)[*Proposal and writing*],
+                    style: (stroke: 8pt + palette.primary),
+                    {
+                        task(
+                            "Proposal",
+                            (0, 0.5),
+                            style: (stroke: 3pt + palette.primary),
+                        )
+                        task(
+                            "Final report writing",
+                            (3, 4.5),
+                            style: (stroke: 3pt + palette.accent-green),
+                        )
+                    },
+                )
+
+                taskgroup(
+                    title: [*Media & Cementation Formulation*],
+                    style: (stroke: 8pt + palette.accent-green),
+                    {
+                        task(
+                            "Obtain medium compositions",
+                            (0, 0.65),
+                            style: (stroke: 3pt + palette.accent-green),
+                        )
+                        task(
+                            "Passage bacteria",
+                            (0.42, 1),
+                            style: (stroke: 3pt + palette.accent-green),
+                        )
+                        task(
+                            "Bacterial staining",
+                            (0.42, 1),
+                            style: (stroke: 3pt + palette.accent-green),
+                        )
+                        task(
+                            "Growth characteristics",
+                            (0.5, 1.5),
+                            style: (stroke: 3pt + palette.accent-green),
+                        )
+                    },
+                )
+
+                taskgroup(
+                    title: [*Cementation Solution*],
+                    style: (stroke: 8pt + palette.accent-orange),
+                    {
+                        task(
+                            "Troubleshoot cementation",
+                            (0.5, 1),
+                            style: (stroke: 3pt + palette.accent-orange),
+                        )
+                        task(
+                            "CCD on cementation solution",
+                            (1, 2),
+                            style: (stroke: 3pt + palette.accent-orange),
+                        )
+                    },
+                )
+
+                taskgroup(
+                    title: [*Application Method Analysis*],
+                    style: (stroke: 8pt + palette.accent-plum),
+                    {
+                        task(
+                            "Cement making",
+                            (2, 3),
+                            style: (stroke: 3pt + palette.accent-plum),
+                        )
+                        task(
+                            "Cement analysis",
+                            (3, 3.5),
+                            style: (stroke: 3pt + palette.accent-plum),
+                        )
+                        task(
+                            "Data analysis",
+                            (3.5, 4),
+                            style: (stroke: 3pt + palette.accent-plum),
+                        )
+                    },
+                )
+
+                milestone(
+                    [*Proposal presentation* — Dec 3],
+                    at: 0.065,
+                    style: (stroke: (dash: "dashed")),
+                )
+
+                // Approximate marker for the second week of April; exact day TBD.
+                milestone(
+                    [*Thesis presentation* — 2nd week of April],
+                    at: 4.23,
+                    style: (stroke: (dash: "dashed")),
+                )
+            },
+        )
+    ]
+]
 
 = Summaries
 
 == Summary
-- Current mine tailing practices leads to dust release and pollution
-    - Soil stabilisation can decrease this pollution
-- MICP can be used for soil stabilisation, relying on ureolytic bacteria
-- Calcite precipitation is affected by bacterial type and cementation conditions, among other things
-- Fibres can provide nucleation sites for precipitation, and adds tensile strength
-- Direct mixing and surface percolation could be incorporated to current mine tailing setup
+- Majority of mines uses tailing pond as tailing management
+    - Risk of dam failures and pollution due to dust generation
+
+- Biocementation precipitates #ch[CaCO3] (calcite) via ureolytic bacteria through urea hydrolysis
+    - _S. pasteurii_ as model organism
+    - Calcite precipitate bonded soil particles into a solid mass
+
+- Performance depends on bacterial type, cementation condition, pH level, and temperature
+    - Lab grade media can be very expensive for large-scale application
+
+- This project screens for low-cost media through factorial design, optimise cementation condition through central composite design and test a pre-mixed fibre + surface percolation method
+
+- Preliminary results show quantifiable urease activity and visible calcite precipitation
 
 == Implementation
 
