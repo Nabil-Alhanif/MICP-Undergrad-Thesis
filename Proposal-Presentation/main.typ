@@ -49,18 +49,18 @@
 ][
 
     Waste materials from mining@edrakiDesigningMineTailings2014@cacciuttoloSocioEnvironmentalRisksLinked2023:
-    - Fine grained rocks
+    - Fine-grained rocks
     - Soil
     - Silts
     - Clay
 
     #highlight-block(
         "8.85 Billion Tonnes",
-        [Total tailing produced in 2016@bakerCHAPTERIIMINE],
+        [Total tailings produced in 2016@bakerCHAPTERIIMINE],
     )
 
     #highlight-block(
-        [Tailing from copper mining],
+        [Tailings from copper mining],
         [
             - 95-99% of all processed ore@edrakiDesigningMineTailings2014
             - *50%* of global tailing production@bakerCHAPTERIIMINE
@@ -101,9 +101,9 @@
     #highlight-block(
         [Thickened Paste@shengoReviewPracticesManagements2021@martinezReutilizationRecyclingReprocessing],
         [
-            - De-watered
+            - Dewatered
             - Thickened into paste
-            - Spreaded and stacked
+            - Spread and stacked
         ],
         accent: palette.accent-orange,
         fill: palette.pale-orange,
@@ -116,7 +116,7 @@
 #cols(lazy-layout: true)[
     #block()[
         #figure-panel(
-            caption: [Tailing dam breach; Brumadhino, Brazil 2019 @martinezReutilizationRecyclingReprocessing],
+            caption: [Tailing dam breach; Brumadinho, Brazil 2019 @martinezReutilizationRecyclingReprocessing],
         )[
             #image("assets/Brumadhino - Martinez.png")
         ]
@@ -125,7 +125,7 @@
 ][
     #block()[
         #figure-panel(
-            caption: [Wind erosion on dried mine tailing site@valenzuelatDustSuppressantTreatments2014],
+            caption: [Wind erosion on dried mine tailings site@valenzuelatDustSuppressantTreatments2014],
         )[
             #image("assets/Tailing Wind Erosion - Valenzuela et al.png")
         ]
@@ -324,7 +324,7 @@
     #highlight-block(
         [Concentration],
         [
-            - Commonly varied from 0.01 - 1M
+            - Commonly varied from 0.01 - 1 M
             - May not be equimolar
                 - No consensus on which one should be higher
             - Lower concentration $->$ more uniform precipitation@alqabanyFactorsAffectingEfficiency2011
@@ -447,7 +447,7 @@
     [Bacterial Growth],
     [
         - Generally, optimal around 25 - 35$degree$C @rajasekarMICPPotentialSustainable2021
-        - But, must be studied for each bacteria of interests
+        - But, must be studied for each bacterium of interest
     ],
     fill: palette.pale-green,
     accent: palette.accent-green,
@@ -577,7 +577,7 @@
                 "assets/Large Scale MICP - Van Paassen et al.png",
                 height: 80%,
             ),
-            caption: [Large scale MICP application@BioMediatedGroundImprovement],
+            caption: [Large-scale MICP application@BioMediatedGroundImprovement],
         ) <fig-large-scale-micp---van-paassen-et-al>
     ]
 ]
@@ -588,7 +588,7 @@
 #highlight-block[
     Goal 1
 ][
-    Analyse growth characteristic of different MICP-capable bacterias in different media
+    Analyse the growth characteristics of different MICP-capable bacteria in different media
 ]
 
 #highlight-block(
@@ -596,7 +596,7 @@
         Goal 2
     ],
     [
-        Design a cementation solution that will produce good amount of MICP at a reasonable time
+        Design a cementation solution that will produce a good amount of MICP in a reasonable time
     ],
     accent: palette.accent-green,
     fill: palette.pale-green,
@@ -607,7 +607,7 @@
         Goal 3
     ],
     [
-        Design a scalable application method for mine tailing cementation
+        Design a scalable application method for mine tailings cementation
     ],
     accent: palette.accent-orange,
     fill: palette.pale-orange,
@@ -620,7 +620,7 @@
     Growth characteristic in different media
 ][
     - _S. pasteurii_ as control
-    - Two environmental sample from mine site
+    - Two environmental samples from the mine site
 ]
 
 #highlight-block(
@@ -663,7 +663,7 @@
                 image(
                     "assets/Gram Staining Sample - Smith et al.png",
                 ),
-                caption: [Example of gram staining@smithGramStainProtocols2019],
+                caption: [Example of Gram staining@smithGramStainProtocols2019],
             )
         ],
     )
@@ -769,8 +769,8 @@
         [Measurement],
         [
             - Solution incubated for 1 week with shaking@imranDurabilityImprovementBiocemented2022
-            - Filtered through microfilter
-            - Mass recorded before and after acid-wash
+            - Filtered through a microfilter
+            - Mass recorded before and after acid wash
             - Change in mass is the #ch[CaCO3] content@zhaoComparativeStudyDustsuppression2026
         ],
         fill: palette.pale-green,
@@ -943,10 +943,10 @@
         Additional Observation
     ],
     [
-        After experiment, solution was kept for 5 more days.
+        After the experiment, the solution was kept for 5 more days.
 
         It is observed that:
-        - Conductivity values had returned to its initial value
+        - Conductivity values had returned to their initial value
         - I hypothesise that conductivity reading forms an inverse parabola
     ],
 )
@@ -1120,17 +1120,17 @@
 = Summaries
 
 == Summary
-- Majority of mines uses tailing pond as tailing management
+- The majority of mines use tailings ponds for tailings management
     - Risk of dam failures and pollution due to dust generation
 
 - Biocementation precipitates #ch[CaCO3] (calcite) via ureolytic bacteria through urea hydrolysis
     - _S. pasteurii_ as model organism
-    - Calcite precipitate bonded soil particles into a solid mass
+    - Calcite precipitate bonds soil particles into a solid mass
 
 - Performance depends on bacterial type, cementation condition, pH level, and temperature
-    - Lab grade media can be very expensive for large-scale application
+    - Lab-grade media can be very expensive for large-scale application
 
-- This project screens for low-cost media through factorial design, optimise cementation condition through central composite design and test a pre-mixed fibre + surface percolation method
+- This project screens for low-cost media through factorial design, optimises cementation conditions through central composite design and tests a pre-mixed fibre + surface percolation method
 
 - Preliminary results show quantifiable urease activity and visible calcite precipitation
 
@@ -1141,20 +1141,20 @@
     image(
         "assets/BioRender/Mine Tailing Management Method/3 - Updated Method.png",
     ),
-    caption: [Mine tailing management system, adapted from Martinez, 2019 @martinezReutilizationRecyclingReprocessing. Made with BioRender AI],
+    caption: [Mine tailings management system, adapted from Martinez, 2019 @martinezReutilizationRecyclingReprocessing. Made with BioRender AI],
 )
 
 = Bibliography & Acknowledgement
 == Acknowledgement
 #highlight-block([AI Usage], [
     - AI is used in this project to *compile tables and figures* from references.
-    - AI is used for *grammar checking*, and is *NOT* used to *write* any parts
-    - AI is used to solve typst related issue on template and formatting
+    - AI & Grammarly is used for *grammar checking*, and is *NOT* used to *write* any parts
+    - AI is used to solve Typst-related issues with the template and formatting
     - Any *references* taken from AI are *manually verified*
 ])
 
 #highlight-block([BioRender], [
-    BioRender is used to create figure and rendering in this document
+    BioRender is used to create figures and renderings in this document
 ])
 == Bibliography
 #show: touying-set-config.with(config-common(breakable: true))
