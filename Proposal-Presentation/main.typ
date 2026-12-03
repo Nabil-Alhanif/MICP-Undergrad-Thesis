@@ -256,7 +256,6 @@
         fill: palette.pale-green,
         accent: palette.accent-green,
     )
-    #lazy-v(1fr)
 ][
     #highlight-block(
         [pH],
@@ -742,13 +741,14 @@
 ][
     #highlight-block([Conductivity Meter], [
         - Change in conductivity measured over 5 minutes@zhaoComparativeStudyDustsuppression2026@omoregieLowcostCultivationSporosarcina2019
-        - Calibration curve obtained from literature and urease enzyme standard
+        - Calibration curve obtained from literature and enzyme standard
     ])
 
     #highlight-block(
         [Unit Conversion],
         [
             $U = Delta sigma times m$
+            - $U$ = Urease activity (mmol/L-min)
             - $Delta sigma$ = Change in conductivity \ (ms/cm-min)
             - $m$ = Slope of calibration curve \ (mmol-cm/ms-L)
         ],
