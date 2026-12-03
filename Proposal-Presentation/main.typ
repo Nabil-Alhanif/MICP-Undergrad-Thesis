@@ -398,6 +398,45 @@
 
 == MICP - pH
 
+#figure(
+    grid(
+        columns: 3,
+        [
+            #box(
+                //overlay: align(left + top)[text(size: 10pt, weight: "bold", "(a)")],
+                image(
+                    "assets/Omoregie 2019 - Fig 4A.png",
+                    height: 50%,
+                    fit: "stretch",
+                ),
+            )
+        ],
+        [
+            #box(
+                //overlay: align(left + top)[text(size: 10pt, weight: "bold", "(b)")],
+                image(
+                    "assets/Omoregie 2019 - Fig 4B.png",
+                    height: 50%,
+                    fit: "stretch",
+                ),
+            )
+        ],
+
+        [
+            #box(
+                //overlay: align(left + top)[text(size: 10pt, weight: "bold", "(b)")],
+                image(
+                    "assets/Omoregie 2019 - Fig 4C.png",
+                    height: 50%,
+                    fit: "stretch",
+                ),
+            )
+        ],
+    ),
+
+    caption: [Comparison of readings at different initial medium pH. A). Biomass production. B). pH. C). Urease activity.@omoregieLowcostCultivationSporosarcina2019],
+)
+
 == MICP - Temperature
 #highlight-block([Urease Activity], [
     - Optimally 25 - 35$degree$C @omoregieExperimentalOptimisationVarious2017@okwadhaOptimumConditionsMicrobial2010
@@ -523,6 +562,25 @@
 ]
 
 == MICP - Application Method
+
+#cols(columns: (0.55fr, 1fr), gutter: 1em)[
+    #align(center)[
+        #figure(
+            image("assets/Cement Column - Al Qabany et al.jpg", height: 80%),
+            caption: [MICP cement column sample @alqabanyFactorsAffectingEfficiency2011],
+        )
+    ]
+][
+    #align(center)[
+        #figure(
+            image(
+                "assets/Large Scale MICP - Van Paassen et al.png",
+                height: 80%,
+            ),
+            caption: [Large scale MICP application @BioMediatedGroundImprovement],
+        ) <fig-large-scale-micp---van-paassen-et-al>
+    ]
+]
 
 = Objectives
 
@@ -1078,7 +1136,18 @@
 
 == Implementation
 
-= Bibliography
+= Bibliography & Acknowledgement
+== Acknowledgement
+#highlight-block([AI Usage], [
+    - AI is used in this project to *compile tables and figures* from references.
+    - AI is used for *grammar checking*, and is *NOT* used to *write* any parts
+    - AI is used to solve typst related issue on template and formatting
+    - Any *references* taken from AI are *manually verified*
+])
+
+#highlight-block([BioRender], [
+    BioRender is used to create figure rendering in this document
+])
 == Bibliography
 #show: touying-set-config.with(config-common(breakable: true))
 #show bibliography: set text(size: 12pt)
