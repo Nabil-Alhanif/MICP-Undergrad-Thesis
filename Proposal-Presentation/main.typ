@@ -193,25 +193,25 @@
     block(width: 100%, fill: palette.card)[
         #set std.align(center)
         #alternatives[
-            #image("assets/BioRender/MICP-Mechanism/2 - P1.png"),
+            #image("assets/BioRender/MICP-Mechanism/2 - P1.png")
         ][
-            #image("assets/BioRender/MICP-Mechanism/3 - P2.png"),
+            #image("assets/BioRender/MICP-Mechanism/3 - P2.png")
         ][
-            #image("assets/BioRender/MICP-Mechanism/4 - P2-2.png"),
+            #image("assets/BioRender/MICP-Mechanism/4 - P2-2.png")
         ][
-            #image("assets/BioRender/MICP-Mechanism/5 - P3.png"),
+            #image("assets/BioRender/MICP-Mechanism/5 - P3.png")
         ][
-            #image("assets/BioRender/MICP-Mechanism/6 - P4.png"),
+            #image("assets/BioRender/MICP-Mechanism/6 - P4.png")
         ][
-            #image("assets/BioRender/MICP-Mechanism/7 - P5.png"),
+            #image("assets/BioRender/MICP-Mechanism/7 - P5.png")
         ][
-            #image("assets/BioRender/MICP-Mechanism/8 - P6.png"),
+            #image("assets/BioRender/MICP-Mechanism/8 - P6.png")
         ][
-            #image("assets/BioRender/MICP-Mechanism/9 - P7.png"),
+            #image("assets/BioRender/MICP-Mechanism/9 - P7.png")
         ][
-            #image("assets/BioRender/MICP-Mechanism/10 - P8.png"),
+            #image("assets/BioRender/MICP-Mechanism/10 - P8.png")
         ][
-            #image("assets/BioRender/MICP-Mechanism/12 - Final.png"),
+            #image("assets/BioRender/MICP-Mechanism/12 - Final.png")
         ]
 
         #only("10")[
@@ -339,7 +339,7 @@
                 )
                 #place(
                     rect(
-                        width: 3em,
+                        width: 4em,
                         fill: white,
                         stroke: black,
                         align(center + horizon)[#text(size: 14pt)[0.25 M]],
@@ -357,7 +357,7 @@
                 )
                 #place(
                     rect(
-                        width: 3em,
+                        width: 4em,
                         fill: white,
                         stroke: black,
                         align(center + horizon)[#text(size: 14pt)[0.5 M]],
@@ -425,11 +425,11 @@
     )
     #figure(
         table(
-            columns: (1.1fr, 0.6fr, 1fr),
+            columns: (1.2fr, 0.6fr, 1fr),
             inset: 0.5em,
             stroke: none,
             toprule(),
-            table.header([*Name*], [*Formula*], [*Cost per Litre*]),
+            table.header([*Name*], [*Formula*], [*Cost*]),
             midrule(),
 
             [Food-grade yeast extract @omoregieLowcostCultivationSporosarcina2019],
@@ -438,7 +438,7 @@
 
             [Molasses @zhaoComparativeStudyDustsuppression2026],
             [2%],
-            [USD 0.66/kg@vallevargasDesignAgroindustrialByproductsbased2024],
+            [USD 0.66 / kg],
 
             bottomrule(),
         ),
@@ -473,7 +473,7 @@
 ][
     #highlight-block(
         [
-            Injection Method @harkesFixationDistributionBacterial2010@imranDurabilityImprovementBiocemented2022:
+            Injection Method @harkesFixationDistributionBacterial2010@imranDurabilityImprovementBiocemented2022
         ],
         [
             - Solution injected through the column
@@ -505,32 +505,33 @@
 = Objectives
 
 == Objectives
-/*
-#block(
-    width: 100%,
-    fill: palette.pale-orange,
-    stroke: (4pt + palette.accent-orange),
-    inset: (x: 1em, y: 0.85em),
-)[
-    #stack(
-        spacing: .8em,
-        text()[
-            *Analyse growth characteristic of different MICP-capable bacterias in different media*
-        ],
-        text()[
-            *Question*: What industrial media can be used to grow ureolytic bacteria?
-        ],
-        text()[
-            *Hypothesis*: Bacteria can grow in complex industrial media
-        ],
-    )
-
+#highlight-block[
+    Goal 1
+][
+    Analyse growth characteristic of different MICP-capable bacterias in different media
 ]
-*/
 
-1. Analyse growth characteristic of different MICP-capable bacterias in different media
-2. Design a cementation solution that will produce good amount of MICP at a reasonable time
-3. Design a scalable application method for mine tailing cementation
+#highlight-block(
+    [
+        Goal 2
+    ],
+    [
+        Design a cementation solution that will produce good amount of MICP at a reasonable time
+    ],
+    accent: palette.accent-green,
+    fill: palette.pale-green,
+)
+
+#highlight-block(
+    [
+        Goal 3
+    ],
+    [
+        Design a scalable application method for mine tailing cementation
+    ],
+    accent: palette.accent-orange,
+    fill: palette.pale-orange,
+)
 
 = Methodology
 
@@ -563,56 +564,146 @@
 
 
 == Cell Morphology
-Samples:
-- _S. pasteurii_ as model organism
-- Two environmental sample from Highland Valley Copper Mine
+#cols(columns: (1.1fr, 1fr))[
+    #figure(
+        image(
+            "assets/BioRender/Testing Method/1 - Gram Staining.png",
+            height: 90%,
+        ),
+        caption: [Gram staining (BioRender)],
+    )
+][
+    #highlight-block(
+        none,
+        [
+            Gram staining for cell morphotyping @smithGramStainProtocols2019
 
-Cell morphotyping with gram staining
+            #v(1em)
+            #figure(
+                image(
+                    "assets/Gram Staining Sample - Smith et al.png",
+                ),
+                caption: [Example of gram staining @smithGramStainProtocols2019],
+            )
+        ],
+    )
+
+]
 
 == Growth Characteristics
 #cols(lazy-layout: true)[
-    - Tested on 5 different media:
+    #highlight-block([Media], [
         - LB broth (control)
         - Bakery yeast extract
         - Molasses
         - Corn syrup liquor
         - Hay fermentate
+    ])
 
-    - Additional Compounds:
-        - Urea
-        - Nickel & trace elements (as cofactor)
-        - Nutrient broth
-        - Buffer/salts
+    #highlight-block(
+        [Additional Compounds],
+        [
+            - Urea
+            - Nickel & trace elements (as cofactor) @lapierreRevealingNutritionalRequirements2020
+            - Nutrient broth
+            - Buffer/salts @lapierreRevealingNutritionalRequirements2020
+        ],
+        fill: palette.pale-orange,
+        accent: palette.accent-orange,
+    )
 ][
-    - Growth Rate Monitoring:
-        - OD600 in Microplate Reader
+    #highlight-block([Analysis], [
+        - Growth Rate Monitoring:
+            - Factorial design
+            - OD600 in Microplate Reader
+            - Plot growth characteristic
+            - Calculate growth rate based on Michaelis-Menten Kinetics
 
-    - Urease Activity:
-        - Conductivity Reading
+        - Urease Activity:
+            - Conductivity Reading
+            - Converted to urease activity based on calibration curve @zhaoComparativeStudyDustsuppression2026
+        #lazy-v(1fr)
+    ])
 ]
 
 == Growth Monitoring
-#cols(columns: (2fr, 1fr))[
+#cols(columns: (1.2fr, 1fr))[
+    #figure(
+        image("assets/BioRender/Testing Method/3 - Microplate Array.png"),
+        caption: [96-Well Microplate Reader setup (BioRender)],
+    )
 ][
-    - 96 well microplate for large-scale growth rate screening
-        - Requires small volume of media
+    #highlight-block([96 Well Microplate], [
+        - Requires small volume of media (300 uL)
         - Automated reading
+        - High-throughput screening for factorial design
+    ])
 
-    - To collect 5 most promising media formulation for flask scale growth and urease activity
+    #highlight-block(
+        [Next Step],
+        [
+            - Collect 5 most promising media
+            - Grown at flask scale for urease activity measurement
+        ],
+        fill: palette.pale-plum,
+        accent: palette.accent-plum,
+    )
 ]
 
+== Urease Activity
+#cols(columns: (1.2fr, 1fr))[
+    #figure(
+        image(
+            "assets/BioRender/Testing Method/2 - Conductivity Probe.png",
+            height: 85%,
+        ),
+        caption: [96-Well Microplate Reader setup (BioRender)],
+    )
+][
+    #highlight-block([Conductivity Meter], [
+        - Change in conductivity measured over 5 minutes @zhaoComparativeStudyDustsuppression2026@omoregieLowcostCultivationSporosarcina2019
+        - Calibration curve obtained from literature and urease enzyme standard
+    ])
+
+    #highlight-block(
+        [Unit Conversion],
+        [
+            $U = Delta sigma times m$
+            - $Delta sigma$ = Change in conductivity \ (ms/cm-min)
+            - $m$ = Slope of calibration curve \ (mmol-cm/ms-L)
+        ],
+        fill: palette.pale-plum,
+        accent: palette.accent-plum,
+    )
+]
+
+
 == Cementation Solution
-#cols(lazy-layout: true)[
-    - Vary:
+#cols(columns: (1.5fr, 1fr))[
+    #highlight-block([Central Composite Design], [
         - Urea level (0.25 - 0.75 M)
         - Ca2+ level (0.25 - 0.75 M)
-    - pH stabiliser (with or without)
-    - Done with central composite design to find optimum cementation solution
+        - Buffer (with or without)
+    ])
+    #highlight-block(
+        [Measurement],
+        [
+            - Solution incubated for 1 week with shaking @imranDurabilityImprovementBiocemented2022
+            - Filtered through microfilter
+            - Mass recorded before and after acid-wash
+            - Change in mass is the #ch[CaCO3] content @zhaoComparativeStudyDustsuppression2026
+        ],
+        fill: palette.pale-green,
+        accent: palette.accent-green,
+    )
 ][
-    Measurement:
-    - Solution incubated for 1 week with shaking
-    - Filtered through microfilter
-    - Use acid-wash method to measure CaCO3 precipitation
+    #figure(
+        image(
+            "assets/BioRender/Testing Method/4 - Vacum Filtration.png",
+            height: 85%,
+        ),
+        caption: [Setup for filtration and acid wash (BioRender)],
+    )
 ]
 
 == Application
