@@ -41,7 +41,7 @@
 #cols(columns: (2.5fr, 2fr), gutter: 1.1em)[
     #align(horizon)[
         #figure-panel(
-            caption: [Conventional Tailing Facility in the Andes@cacciuttoloSocioEnvironmentalRisksLinked2023],
+            caption: [Conventional tailing facility in the Andes@cacciuttoloSocioEnvironmentalRisksLinked2023],
         )[
             #image("assets/Tailing Pond - Cacciuttolo et al.png")
         ]
@@ -494,7 +494,7 @@
 
             [Food-grade yeast extract@omoregieLowcostCultivationSporosarcina2019],
             [15 g/L],
-            [USD 1.59],
+            [USD 0.27],
 
             [Molasses@zhaoComparativeStudyDustsuppression2026],
             [2%],
@@ -736,7 +736,7 @@
             "assets/BioRender/Testing Method/2 - Conductivity Probe.png",
             height: 85%,
         ),
-        caption: [96-Well Microplate Reader setup (BioRender)],
+        caption: [Conductivity reading setup (BioRender)],
     )
 ][
     #highlight-block([Conductivity Meter], [
@@ -967,7 +967,7 @@
                 ),
             )
         }),
-        caption: [asfdasd],
+        caption: [Calcite precipitation from culture solution],
     )
 
 ][
@@ -981,7 +981,7 @@
                 fit: "cover",
             ),
         )),
-        caption: [asfdasd],
+        caption: [Calcite precipitation from culture solution],
     )
 
 ]
