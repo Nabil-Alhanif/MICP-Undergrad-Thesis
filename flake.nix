@@ -53,6 +53,9 @@
             ps.curl-cffi
             ps.pillow
             ps.numpy
+            ps.opencv4
+            ps.pandas
+            ps.matplotlib
             ps.edge-tts
           ]);
         in

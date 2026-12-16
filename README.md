@@ -27,3 +27,8 @@ See how it looks like in this [**preview PDF**](https://github.com/user-attachme
     <img width="600px" src="https://github.com/user-attachments/assets/15f54219-c275-4b0c-907a-f38e8b73a2e9" />
 
 4. **Enjoy**. Finally, follow the hints in the document itself (see its Intro chapter). Click anywhere in the preview pane to jump to the respective code.
+
+## Conductivity video extraction
+
+The OpenCV/NumPy extractor and usage instructions are in
+[`EXTRACT_CONDUCTIVITY.md`](EXTRACT_CONDUCTIVITY.md).
