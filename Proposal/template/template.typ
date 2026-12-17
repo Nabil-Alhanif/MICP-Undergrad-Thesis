@@ -65,10 +65,15 @@
         gap: 1em,
     )
 
-    // Center caption, but left-align text inside
+    // Place table captions above tables; left-align them and keep other captions centered.
     // https://forum.typst.app/t/how-to-center-caption-but-left-align-the-text-inside/2561
+    show figure.where(kind: table): set figure.caption(position: top)
     show figure.caption: it => {
-        align(box(align(it, left)), center)
+        if it.kind == table {
+            align(it, left)
+        } else {
+            align(box(align(it, left)), center)
+        }
     }
 
     show link: it => {

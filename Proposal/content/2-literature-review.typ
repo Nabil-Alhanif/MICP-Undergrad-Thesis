@@ -31,7 +31,7 @@ Contrary to BCM, biologically induced mineralisation (BIM) happens when cell met
 Microbially induced calcite precipitation (MICP) is a type of BIM, in which precipitation is induced and controlled by microbial enzymes. The most commonly used enzyme for MICP is urease, with mechanism shown in @fig:micp-mechanism. Reactions involved in MICP are as follows:
 
 #reaction[
-    #ch("CO(NH2)2 + H2) -> 2NH3 + CO2")
+    #ch("CO(NH2)2 + H2O -> 2NH3 + CO2")
 ] <rxn:hydrolysis-urea>
 #reaction[
     #ch("NH3 + H2O -> NH4+ + OH-")
@@ -89,6 +89,9 @@ Temperature is another important factor that affects microbial growth, urease ac
 
 For MICP, _S. pasteurii_ and urease activity are optimum around 25 - 35 $degree$C @okwadhaOptimumConditionsMicrobial2010@rajasekarMICPPotentialSustainable2021@omoregieExperimentalOptimisationVarious2017. In particular, urease activity declines above 35$degree$C and denatures completely above 60$degree$C @alqabanyFactorsAffectingEfficiency2011@rajasekarMICPPotentialSustainable2021. This is important as most Canadian mines are operating in the North, and are thus subjected to cold climates @halabiAddressingSpecificSafety2022.
 
+== Challenges
+One of the main challenges for large scale MICP application is cost. Growing bacteria isn't necesssarily cheap; common lab grade media can range from USD 1.5 to over than USD 130 per litre @omoregieLowcostCultivationSporosarcina2019. For MICP, Abharian and Sadrekarimi posted the price of almost 2300 CAD per $"m"^3$ @abharianDevelopmentLowcostMICP2026. Another cost component is trucking and transport. Most mines in Canada are located in remote area, making trucking and transport of materials expensive @omoregieLowcostCultivationSporosarcina2019. As a result, utilising low cost media and readily available materials close to the mining site is necessary to reduce the associated cost of MICP.
+
 /*
 === Engineering Considerations for MICP
 The precipitation rate and effectiveness of MICP is affected by several different factors @mujahStateoftheArtReviewBiocementation2017. For engineering applications, these factors must be assessed and considered before implementing a solution.
@@ -106,20 +109,64 @@ The precipitation rate and effectiveness of MICP is affected by several differen
 //=== Challenges
 
 
-== Medium Design
+== Engineering Design of MICP
+Based on the factors and mechanism discussed earlier, several key engineering designs can be made for MICP.
+
+=== Medium Design
+Growth media are divided into two types: defined and complex media. Defined media contains specific amounts of pure compounds with known chemical compositions, while complex media contains natural compounds whose specific composition isn't exactly known @shulerOverviewBiologicalBasics2017. Regardless of their types, growth media contains macronutrients such as carbon, nitrogen, potassium, and phosphorus, and micronutrients such as iron (trace elements).
+
+The specific design of growth media is highly relevant to the bacterial culture as it will dictate how fast and how active the culture grows. For example, different carbon sources can be used to optimise for the bacteria's metabolism, while certain trace elements can be added or omitted as necessary.
+
+One of the most definitive source for _S. pasteurii_ nutritional requirement is the work done by Lapierre et al. They investigated _S. pasteurii_ growth and activity in different defined media composition, removing one compound at a time to see it's impact. They found that trace elements, #ch[K2HPO4], vitamins, and several amino acid groups are crucial in its growth @lapierreRevealingNutritionalRequirements2020.
+
+Medium design is also relevant to cost. Different media will have different associated costs depending on what compounds are included. For example, Luria-Bertani broth containing yeast extract costs around 4 USD, while brain-heart infusion broth containing brain and heart tissue can cost more than 130 USD @omoregieLowcostCultivationSporosarcina2019. Regarding complex and defined media, complex media tends to be cheaper @shulerOverviewBiologicalBasics2017.
+
+In order to minimise medium-associated costs, many researchers have look into alternative low-cost complex media. By using industrial grade media, Abharian and Sadrekarimi reported a nearly 90% cost reduction -- from 2300 CAD to 267 CAD per metre$""^3$ @abharianDevelopmentLowcostMICP2026. Several low cost medium design is tabulated in @tab:low-cost-media below. While low-cost media has been a topic of interests, many papers did not report their medium cost.
+
+#figure(
+    table(
+        columns: (1.5fr, 1fr, 1fr),
+        align: (left, center, center),
+        inset: 0.5em,
+        toprule(),
+        table.header([*Carbon Source*], [*Amount*], [*Cost*]),
+
+        [Food-grade yeast extract @omoregieLowcostCultivationSporosarcina2019],
+        [15 g/L],
+        [USD 0.27],
+
+        [Bakery yeast extract @abharianDevelopmentLowcostMICP2026],
+        [40 g/L],
+        [USD 39 / m$""^3$],
+
+        [Molasses @zhaoComparativeStudyDustsuppression2026],
+        [2% v/v],
+        [USD 0.66 / kg @vallevargasDesignAgroindustrialByproductsbased2024],
+
+        [Lactose mother liquor @achalLactoseMotherLiquor2009],
+        [10% v/v],
+        [Not Reported],
+
+        midrule(),
+    ),
+    caption: [Comparison of low-cost medium design reported in literature],
+) <tab:low-cost-media>
+
+/*
 - Talk about why medium design is important in cell culture
 - How it would affect large scale productions, and what considerations must be considered
 - Discuss the nutritional requirement for MICP -> Lapierre’s paper and describe why each of those is important
 - Discuss and compare what other people have said about medium design for MICP
+*/
 
-== Cementation Condition
+=== Cementation Condition
 - Ca2+ & urea is very important for MICP
 - Discuss what the ratio of Ca2+ to urea means, and how people have been varying this
 - Discuss the impact of varying Ca2+ & urea level, and what people have observed
 - Discuss additional components that could be added into the cementation condition
 - Add a table comparing different concentration & ratio and its results
 
-== Application Method
+=== Application Method
 - Discuss the injection method in details; add diagram on how it is done
 - Discuss the percolation method -> spraying
 - Discuss the premixing method
