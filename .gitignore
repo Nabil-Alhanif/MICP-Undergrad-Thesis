@@ -2,4 +2,5 @@
 .direnv/
 .opencode/
 __pycache__
+python_dev_executable
 Experimental Data/
