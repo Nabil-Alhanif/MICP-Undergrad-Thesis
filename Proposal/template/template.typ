@@ -93,14 +93,18 @@
     // https://github.com/typst/typst/discussions/1917#discussioncomment-6703472
     // https://github.com/EpicEricEE/typst-equate/issues/11#issuecomment-2633709934
     set math.equation(
-        numbering: "(1.1)",
+        numbering: n => numbering(
+            "(1.1)",
+            counter(heading).get().first(),
+            n,
+        ),
         supplement: none,
     )
 
     show ref: it => {
         if it.element != none and it.element.func() == math.equation {
             // custom reference for equations
-            link(it.target)[(#it)]
+            link(it.target)[#it]
         } else {
             it
         }
@@ -116,15 +120,23 @@
     set heading(numbering: "1.1")
     // disable numbering for 3rd level headings
     // https://stackoverflow.com/a/77488450/
-    show heading.where(level: 3): it => [
-        #block(it.body)
-    ]
+    show heading.where(level: 3): it => {
+        set text(size: 14pt)
+        block(it.body)
+    }
+    show heading.where(level: 4): it => {
+        set text(style: "italic")
+        block(it.body)
+    }
 
     // 📖 Chapter Title Page
     show heading.where(level: 1): it => {
         if it.numbering == none {
             it
         } else {
+            // Restart equation numbering for each chapter.
+            counter(math.equation).update(0)
+
             // Ensure each chapter starts on a right-hand page
             // (haven't found a satisfying solution for this yet)
             // https://github.com/typst/typst/discussions/4337

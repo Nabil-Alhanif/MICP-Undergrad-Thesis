@@ -3,6 +3,13 @@
 #import "@preview/unify:0.7.1": *
 #import "@preview/chemformula:0.1.3": ch
 
+#let reaction(body) = math.equation(
+    block: true,
+    numbering: n => [Rxn #numbering("1.1", counter(heading).get().first(), n)],
+    supplement: none,
+    body,
+)
+
 #import "@preview/subpar:0.2.2"
 #import "@preview/dashy-todo:0.0.2": *
 #import "@preview/embiggen:0.0.1": *

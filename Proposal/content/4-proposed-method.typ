@@ -5,6 +5,8 @@
 #chapter-summary[
 ]
 
+= Proposed Method
+
 Real world MICP applications generally consists of four steps: culture cultivation, culture injection or application, urease-catalysed calcium carbonate precipitation, and excess ammonium chloride extraction @BioMediatedGroundImprovement. Based on these four steps and the objectives outlined above, I propose a two-phase experimental design: growth and media study, followed by cementation design and concrete testing.
 
 == Phase 1: Growth and Media Study
