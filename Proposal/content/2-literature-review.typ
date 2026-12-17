@@ -25,6 +25,43 @@ Contrary to BCM, biologically induced mineralisation (BIM) happesn when cell met
 == Microbially Induced Calcite Precipitation
 Calcite is a major crystalline structural polymorphs of CaCO3, alongside aragonite and vaterite. In MICP, calcite precipitation is induced and controleld by microbial enzymes, for example, urease.
 
+Urease is the first enzyme to be crystallised and is shown to contain nickel @natarajanKineticStudyEnzyme1995. It’s main chemical function is to catalyse the hydrolysis of urea into carbon dioxide and ammonia. The mechanism of ureolysis-driven MICP is described below:
+
+MICP processes uses ureolytic bacteria, that is, bacteria that can produce the enzyme urease. Many ureolytic bacteria exists and have been tested and used in MICP process before. This is listed below in <TABLE>. The most common bacteria to be used in MICP is Sporosarcina pasteurii, previously known as Bacillus pasteurii.
+
+\<ADD TABLE LISTING DIFFERENT UREOLYTIC BACTERIAS>
+
+=== Factors Affecting MICP
+==== pH
+==== Temperature
+==== Medium Design
+==== Choice of Microbes
+
+=== Challenges
+- Selection of microbes
+- Cost & method of application
+
+== Medium Design
+- Talk about why medium design is important in cell culture
+- How it would affect large scale productions, and what considerations must be considered
+- Discuss the nutritional requirement for MICP -> Lapierre’s paper and describe why each of those is important
+- Discuss and compare what other people have said about medium design for MICP
+
+== Cementation Condition
+- Ca2+ & urea is very important for MICP
+- Discuss what the ratio of Ca2+ to urea means, and how people have been varying this
+- Discuss the impact of varying Ca2+ & urea level, and what people have observed
+- Discuss additional components that could be added into the cementation condition
+- Add a table comparing different concentration & ratio and its results
+
+== Application Method
+- Discuss the injection method in details; add diagram on how it is done
+- Discuss the percolation method -> spraying
+- Discuss the premixing method
+- Discuss its relation to the wet-curing method commonly used for concrete
+- Discuss the addition of fibres into the solution
+- Discuss an assembly to do percolation + premixing
+
 == DON'T FORGET TO COMMENT THIS LATER!!!
 #bibliography("../references.bib")
 

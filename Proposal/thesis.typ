@@ -38,7 +38,7 @@
 
 // Bibliography
 #show bibliography: set heading(numbering: "1")
-#bibliography(("references.bib", "references-manual.bib"))
+#bibliography(("references.bib", "references-manual.bib"), style: "vancouver")
 
 // Appendix
 #set heading(numbering: "A", supplement: [Appendix])
