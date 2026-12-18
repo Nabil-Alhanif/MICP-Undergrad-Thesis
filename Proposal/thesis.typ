@@ -1,10 +1,10 @@
 #import "template/template.typ": *
 
 #show: thesis.with(
-    title: "Typst-Starter: \nLet's get started with that Thesis",
+    title: "Biocementation: \nStudy of Low-Cost Medium Design and Method of MICP Application for Mine Tailing Solidification",
     author: (
         name: "Muhamad Nabil Alhanif",
-        email: [nabil.alhanif\@malhanif.com],
+        email: [malhanif\@student.ubc.ca],
         homepage: [#link("https://malhanif.com")],
         orcid: none,
         //orcid: "0000-0000-0000-0000",
@@ -12,14 +12,14 @@
     supervisor: "Dr. Susan Baldwin",
     //supervisor-first: "Prof. Dr. First Supervisor",
     //supervisor-second: "Prof. Dr. Second Supervisor",
-    date: datetime(year: 2026, month: 05, day: 07),
+    date: datetime(year: 2026, month: 12, day: 18),
 
     university: "University of British Columbia",
     university-logo: image("assets/UBC-logo.svg", width: 110%),
     organization: "Department of Chemical and Biological Engineering",
     report-type: "Bachelor of Applied Science",
 
-    abstract-en: include "content/0-abstract.typ",
+    //abstract-en: include "content/0-abstract.typ",
     //abstract-de: include "content/abstract-de.typ",
 )
 
@@ -35,6 +35,7 @@
 #include "content/3-objectives.typ"
 #include "content/4-proposed-method.typ"
 #include "content/5-prelim-result.typ"
+#include "content/6-conclusions.typ"
 
 // Bibliography
 #show bibliography: set heading(numbering: "1")

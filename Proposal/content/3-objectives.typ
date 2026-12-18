@@ -16,4 +16,4 @@ Here, the goal is to investigate low-cost industrial media and determined if the
 For this objective, the goal is to optimise urea and #ch[Ca2+] concenetration for cementation. Seven days is chosen as incubation period in accordance to literature sources.
 
 == Objective 3: Design a scalable application method for mine tailings cementation, utilising surface percolation and fibres pre-mixing method.
-For the final objective, I want to combine surface percolation and fibres pre-mixing method and compare their result to regular injection method. This is due to the similarity of surface percolation and pre-mixing method with several unit operations currently in used in tailing management.
+For the final objective, I intend to combine the surface percolation and fibres pre-mixing method and compare their result to regular injection method. This is due to the similarity of surface percolation and pre-mixing method with several unit operations currently in used in tailing management.

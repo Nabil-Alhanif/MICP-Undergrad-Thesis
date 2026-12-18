@@ -126,7 +126,7 @@ One of the most definitive source for _S. pasteurii_ nutritional requirement is 
 
 Medium design is also relevant to cost. Different media will have different associated costs depending on what compounds are included. For example, Luria-Bertani broth containing yeast extract costs around 4 USD, while brain-heart infusion broth containing brain and heart tissue can cost more than 130 USD @omoregieLowcostCultivationSporosarcina2019. Regarding complex and defined media, complex media tends to be cheaper @shulerOverviewBiologicalBasics2017.
 
-In order to minimise medium-associated costs, many researchers have look into alternative low-cost complex media. By using industrial grade media, Abharian and Sadrekarimi reported a nearly 90% cost reduction -- from 2300 CAD to 267 CAD per metre$""^3$ @abharianDevelopmentLowcostMICP2026. Several low cost medium design is tabulated in @tab:low-cost-media below. While low-cost media has been a topic of interests, many papers did not report their medium cost.
+In order to minimise medium-associated costs, many researchers have look into alternative low-cost complex media. By using industrial grade media, Abharian and Sadrekarimi reported a nearly 90% cost reduction -- from 2300 CAD to 267 CAD per metre$""^3$ @abharianDevelopmentLowcostMICP2026. Several low cost medium design is tabulated in @tab:low-cost-media-litrev below. While low-cost media has been a topic of interests, many papers did not report their medium cost.
 
 #figure(
     table(
@@ -157,7 +157,7 @@ In order to minimise medium-associated costs, many researchers have look into al
         bottomrule(),
     ),
     caption: [Comparison of low-cost medium design reported in literature],
-) <tab:low-cost-media>
+) <tab:low-cost-media-litrev>
 
 /*
 - Talk about why medium design is important in cell culture

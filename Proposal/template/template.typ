@@ -444,17 +444,19 @@
     ]
 
     //// Abstract ///////////////////////////////////////////////////////////
-    page[
-        #align(center + horizon)[
-            #text[*Abstract*]\ \
-            #align(left, abstract-en)
-        ]
+    if abstract-en != none {
+        page[
+            #align(center + horizon)[
+                #text[*Abstract*]\ \
+                #align(left, abstract-en)
+            ]
 
-        #if keywords-en != none [
-            #v(1em)
-            *Keywords:* #keywords-en
+            #if keywords-en != none [
+                #v(1em)
+                *Keywords:* #keywords-en
+            ]
         ]
-    ]
+    }
 
     if abstract-de != none {
         page[
