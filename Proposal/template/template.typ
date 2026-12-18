@@ -141,6 +141,8 @@
         } else {
             // Restart equation numbering for each chapter.
             counter(math.equation).update(0)
+            counter(figure.where(kind: image)).update(0)
+            counter(figure.where(kind: table)).update(0)
 
             // Ensure each chapter starts on a right-hand page
             // (haven't found a satisfying solution for this yet)

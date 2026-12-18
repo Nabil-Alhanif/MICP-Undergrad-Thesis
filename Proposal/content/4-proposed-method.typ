@@ -7,7 +7,7 @@
 
 = Proposed Method
 
-Based on the objectives outlined before, I proposed a two-phase project: growth and media study, followed by cementation and concrete design.
+Based on the objectives outlined before, I proposed a three-phase project: growth and media study, cementation design, and concrete testing.
 
 == Phase 1: Growth and Media Study
 The first phase of this project is focused on the biologies; studying bacterial growth characteristics in low-cost industrial media. This phase works towards objective 1.
@@ -35,6 +35,7 @@ Lastly, Luria-Bertani broth at pH 7 is used as the baseline media control. Detai
         columns: (1fr, 1fr),
         align: (left, left),
         inset: 0.5em,
+        row-gutter: 0.2em,
         toprule(),
         table.header([*Name*], [*Composition*]),
 
@@ -90,23 +91,22 @@ This method is based on the work of Whiffin @whiffinMicrobialCaCO3Precipitation2
 ==== Colourimetry
 The second method utilises colourimetry with Christensen's Agar. In this method, culture are transferred to a microplate and covered with agar before incubation and measurement over the next hour @cuiQuantitativeHighthroughputUrease2022. While this method is less popular than conductivity reading, it has the advantage of being high-throughput.
 
-== Phase 2: Cementation and Concrete Design
-Phase 2 focuses on the precipitation and cementation side of this project. This phase is divided further into two experiments.
+== Phase 2: Cementation Design
+//Phase 2 focuses on the precipitation and cementation side of this project.
 
-=== Cementation Solution
-This experiment aims to optimise cementation solution by applying central composite design, made with PyDOE 1.8.0 @tisimstPydoePydoeV1802026. Urea and #ch[Ca2+] composition are varied between 0.05 M - 0.5 M each, in accordance to literature. A buffer solution of 10 g/L #ch[NH4Cl] and 2.12 g/L #ch[NaHCO3] is used to stabilise pH @alqabanyFactorsAffectingEfficiency2011.
+//=== Cementation Solution
+Phase 2 aims to optimise cementation solution by applying central composite design, made with PyDOE 1.8.0 @tisimstPydoePydoeV1802026. Urea and #ch[Ca2+] composition are varied between 0.05 M - 0.5 M each, in accordance to literature. A buffer solution of 10 g/L #ch[NH4Cl] and 2.12 g/L #ch[NaHCO3] is used to stabilise pH @alqabanyFactorsAffectingEfficiency2011.
 
 In this experiment, 20 mL concentrated culture (OD600 \~ 10) containing compounds defined above are incubated at 27$degree$C on shaker for 7 days. Post treatment, solutions are filtered through 40 um microfilter and dried for 2 days. After drying, mass of retentate is recorded, followed by 1 M HCl acid wash to dissolve calcite precipitates. Retentate is dried for another two days before reweighing. The change in mass before and after acid wash is the #ch[CaCO3] content @zhaoComparativeStudyDustsuppression2026.
 
-=== Concrete Making & Analysis
-The final experiment is the formation of concrete cylinders and analysis.
+== Phase 3: Concrete Testing
+The final phase is on treatment of soil samples and analysis of the cemented samples.
 
-==== Application Method
-Two application method are done, injection and surface percolation + fibres pre-mixing. Injection is done as a baseline, while surface percolation + fibres pre-mixing as the tested application method. For pre-mixing, hay fibres will be incorporated into the mix. Before mixing, hay fibres are pre-treated with culture to induce bacterial nucleation, following procedure made by Chauhan et al @chauhanTensileStrengthEnhancement2026. Cementation solution is based on the best result from prior experiment.
+Two application method are done, injection and surface percolation + fibres pre-mixing. Injection is done as a baseline, while surface percolation + fibres pre-mixing as the tested application method. For pre-mixing, hay fibres will be incorporated into the mix. Before mixing, hay fibres are pre-treated with culture to induce bacterial nucleation, following procedure made by Chauhan et al @chauhanTensileStrengthEnhancement2026. Cementation solution is based on the best result from Phase 2.
 
-Treatment is applied for three weeks, in accordance with literature. Post treatment, compression strength of samples will be measured, followed by calcite quantification with the acid wash method as described before. Compression testing procedure will follow either concrete or soil testing standard, to be determined based on post-treatment characteristics @chauhanTensileStrengthEnhancement2026.
+Soil samples will be formed in a 50 x 100 mm cylinders made of PVC pipe or 3D printed @choiMethodsCalciumCarbonate2017. Treatment is applied for three weeks, in accordance with literature. Post treatment, compression strength of samples will be measured, followed by calcite quantification with the acid wash method as described before. Compression testing procedure will follow either concrete or soil testing standard, to be determined based on post-treatment characteristics @chauhanTensileStrengthEnhancement2026.
 
-Three application method will be used for each bacteria group, as defined below. To reduce the required sample amount, only the best low-cost media from phase 1 is used in this stage.
+Three application method will be used for each bacteria group, as defined below. To reduce the required sample amount, only the best low-cost media from Phase 1 is used in this stage.
 1. LB media, injection without fibre //; serves as baseline
 2. LB media, percolation + fibre premix //; baseline media with new application method
 3. low-cost media, percolation + fibre premix //; low-cost media with new application method
