@@ -173,6 +173,7 @@ In literature, different concentration of urea and #ch[Ca2+] have been studied. 
 
 Another consideration for cementation condition is the effect of pH. During MICP, pH level of the cementation solution tends to increase to slightly acidic due to the release of ammonium and hydroxide ions following urea hydrolysis. This relates to the pH self-balancing mechanism possessed by urealytic bacteria @omoregieLowcostCultivationSporosarcina2019. Alkaline pH also favours the precipitation of calcite @alqabanyFactorsAffectingEfficiency2011. As a result, buffer solutions are required to maintain pH at a specific level. In this regard, 10 g/L #ch[NH4Cl] with 2.12 g/L #ch[NaHCO3] have been used in literature @okwadhaOptimumConditionsMicrobial2010@alqabanyFactorsAffectingEfficiency2011.
 
+Finally, regarding treatment period, soil samples are treated for 14 - 21 days @imranDurabilityImprovementBiocemented2022@chauhanTensileStrengthEnhancement2026, while liquid samples are incubated between 5 - 7 days @zhaoComparativeStudyDustsuppression2026@seifanNewInsightsRole2017.
 /*
 - Ca2+ & urea is very important for MICP
 - Discuss what the ratio of Ca2+ to urea means, and how people have been varying this
