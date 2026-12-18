@@ -86,7 +86,7 @@ Growth measurements will be done via OD600 reading by an automated microplate re
 To ensure culture viability for MICP application, urease activity needs to be measured. Currently, two methodologies exists to measure urease activity.
 
 ==== Conductivity Reading
-This method is based on the work of Whiffin @whiffinMicrobialCaCO3Precipitation2004. Cell culture is mixed with urea to a final urea concentration of 1.5 M, and change in conductivity is measured over 5 minutes. Urease activity can then be calculated by multiplying change with calibration curve slope.
+This method is based on the work of Whiffin @whiffinMicrobialCaCO3Precipitation2004. Cell culture is mixed with urea to a final urea concentration of 1.5 M, and change in conductivity is measured over 5 minutes. Literature sources suggests that conductivity reading should increase due to ammonium and carbonate ions produced by urea hydrolysis @omoregieBioprecipitationCalciumCarbonate2021. Urease activity can then be calculated by multiplying change with calibration curve slope.
 
 ==== Colourimetry
 The second method utilises colourimetry with Christensen's Agar. In this method, culture are transferred to a microplate and covered with agar before incubation and measurement over the next hour @cuiQuantitativeHighthroughputUrease2022. While this method is less popular than conductivity reading, it has the advantage of being high-throughput.

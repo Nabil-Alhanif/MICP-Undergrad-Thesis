@@ -18,6 +18,8 @@
 
 #let color-main = rgb("#12346c")
 
+#let uncert = $plus.minus$
+
 // Optional text that is shown on the next chapter title page.
 #let chapter-summary-state = state("thesis-chapter-summary", none)
 #let chapter-summary(text) = chapter-summary-state.update(text)
