@@ -3,6 +3,7 @@
 #import "@preview/unify:0.7.1": *
 #import "@preview/chemformula:0.1.3": ch
 #import "@preview/lilaq:0.6.0" as lq
+#import "@preview/timeliney:0.4.0"
 
 #let reaction(body) = math.equation(
     block: true,
@@ -17,6 +18,24 @@
 #import "@preview/booktabs:0.0.4": *
 
 #let color-main = rgb("#12346c")
+
+#let palette = (
+    primary: rgb("#12346c"),
+    dark: rgb("#0b2147"),
+    accent: rgb("#c28a2c"),
+    bg: rgb("#ffffff"),
+    card: rgb("#f2f5f8"),
+    text-dark: rgb("#202b38"),
+    text-body: rgb("#2b3542"),
+    text-light: rgb("#627286"),
+    border: rgb("#d8e0e8"),
+    accent-green: rgb("#2E6B4F"),
+    pale-green: rgb("EAF2ED"),
+    accent-orange: rgb("#B45309"),
+    pale-orange: rgb("#FFF1E6"),
+    accent-plum: rgb("6F4E7C"),
+    pale-plum: rgb("F1ECF4"),
+)
 
 #let uncert = $plus.minus$
 
