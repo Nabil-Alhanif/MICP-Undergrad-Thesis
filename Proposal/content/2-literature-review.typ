@@ -6,9 +6,10 @@
 ]
 
 = Literature Review
+
+== Biocemnetation
 Biocementation is the process in which calcium carbonate is formed or deposited on a surface, aggregating sandy particulates into larger, coarser clumps @achalBiomineralizationSustainableConstruction2015@BioMediatedGroundImprovement@imranDurabilityImprovementBiocemented2022. In nature, biocementation often occurs along the beachfront, /*where bacterial activities causes calcium carbonate precipitation, */slowly transforming sand into sandstone and other beach rocks @daryonoShallowCoastalCarbonate2023.
 
-== Biocemnetation Pathway
 Biocementation pathway is divided into two type: biologically controlled mineralisation (BCM) and biologically induced mineralisation (BIM) @achalBiomineralizationSustainableConstruction2015.
 
 === Biologically Controlled Mineralisation
@@ -52,7 +53,7 @@ In MICP, urease catalyses the hydrolysis of urea into ammonia and carbon dioxide
     image(
         "../assets/full-micp-mechanism.png",
     ),
-    caption: [Overall ureolytic MICP mechanism],
+    caption: [Overall ureolytic MICP mechanism. Adapted from @dejongBiomediatedSoilImprovement2010, made in BioRender.],
 ) <fig:micp-mechanism>
 
 
@@ -82,7 +83,7 @@ Soil pH level is an important parameter that influences a wide range of soil par
 
 As pH affects microbial growth and activity, it is important to consider this factor during MICP application. In case of _S. pasteurii_, its maximum growth rate is observed at pH 9 and diminishes above pH 11 @okwadhaOptimumConditionsMicrobial2010@lapierreRevealingNutritionalRequirements2020@seifanNewInsightsRole2017. The same is also observed for urease activity with an optimum pH of 8.5 @omoregieLowcostCultivationSporosarcina2019.
 
-Interestingly, literature sources describes a self-balancing pH mechanism during MICP. For example, Omoregie et al grew _S. pasteurii_ in medium with different initial pH, ranging from 5 to 11. They found that the final pH value of their cultures post-MICP are within 9 - 9.5, around the optimum range for _S. pasteurii_ growth. It does, however, still have an effect on final optical density and urease activity of the cultures @omoregieLowcostCultivationSporosarcina2019.
+Interestingly, literature sources describes a self-balancing pH mechanism during MICP. For example, Omoregie et al grew _S. pasteurii_ in medium with different initial pH, ranging from 5 to 11. They found that the final pH value of their cultures post-MICP are within 9 - 9.5, around the optimum range for _S. pasteurii_ growth. It does, however, still have an effect on the final optical density and urease activity of the cultures @omoregieLowcostCultivationSporosarcina2019.
 
 === Temperature
 Temperature is another important factor that affects microbial growth, urease activity, and nucleation site. Bacteria tends to go dormant at low temperature, while high temperature both denatures urease and potentially kills the bacteria.
@@ -91,6 +92,10 @@ For MICP, _S. pasteurii_ and urease activity are optimum around 25 - 35 $degree$
 
 == Challenges
 One of the main challenges for large scale MICP application is cost. Growing bacteria isn't necesssarily cheap; common lab grade media can range from USD 1.5 to over than USD 130 per litre @omoregieLowcostCultivationSporosarcina2019. For MICP, Abharian and Sadrekarimi posted the price of almost 2300 CAD per $"m"^3$ @abharianDevelopmentLowcostMICP2026. Another cost component is trucking and transport. Most mines in Canada are located in remote area, making trucking and transport of materials expensive @omoregieLowcostCultivationSporosarcina2019. As a result, utilising low cost media and readily available materials close to the mining site is necessary to reduce the associated cost of MICP.
+
+/*
+The scalability of current application method is also a challenge. Field tests of up to 100 m$""^3$ biocementation has been reported @BioMediatedGroundImprovement. However, 
+*/
 
 /*
 === Engineering Considerations for MICP
@@ -131,6 +136,8 @@ In order to minimise medium-associated costs, many researchers have look into al
         toprule(),
         table.header([*Carbon Source*], [*Amount*], [*Cost*]),
 
+        midrule(),
+
         [Food-grade yeast extract @omoregieLowcostCultivationSporosarcina2019],
         [15 g/L],
         [USD 0.27],
@@ -147,7 +154,7 @@ In order to minimise medium-associated costs, many researchers have look into al
         [10% v/v],
         [Not Reported],
 
-        midrule(),
+        bottomrule(),
     ),
     caption: [Comparison of low-cost medium design reported in literature],
 ) <tab:low-cost-media>
@@ -160,19 +167,49 @@ In order to minimise medium-associated costs, many researchers have look into al
 */
 
 === Cementation Condition
+Cementation condition revolves around how calcite is precipitated and how certain parameters can be manipulated to impact precipitation. The most important parameter in cementation condition is the concentration of urea and #ch[Ca2+].
+
+In literature, different concentration of urea and #ch[Ca2+] have been studied. A common concentration is 0.5 M, corresponding to 30 g/L urea and 55 g/L respectively @imranDurabilityImprovementBiocemented2022@zhaoComparativeStudyDustsuppression2026@liangSustainableReinforcementMarine2026. Concentration as low as 25 mM has also been studied @achalLactoseMotherLiquor2009@okwadhaOptimumConditionsMicrobial2010. Generally, a higher amount of urea and #ch[Ca2+] will results in a more abundant, but less uniform, calcite precipitation @okwadhaOptimumConditionsMicrobial2010@alqabanyFactorsAffectingEfficiency2011.
+
+Another consideration for cementation condition is the effect of pH. During MICP, pH level of the cementation solution tends to increase to slightly acidic due to the release of ammonium and hydroxide ions following urea hydrolysis. This relates to the pH self-balancing mechanism possessed by urealytic bacteria @omoregieLowcostCultivationSporosarcina2019. Alkaline pH also favours the precipitation of calcite @alqabanyFactorsAffectingEfficiency2011. As a result, buffer solutions are required to maintain pH at a specific level. In this regard, 10 g/L #ch[NH4Cl] with 2.12 g/L #ch[NaHCO3] have been used in literature @okwadhaOptimumConditionsMicrobial2010@alqabanyFactorsAffectingEfficiency2011.
+
+/*
 - Ca2+ & urea is very important for MICP
 - Discuss what the ratio of Ca2+ to urea means, and how people have been varying this
 - Discuss the impact of varying Ca2+ & urea level, and what people have observed
 - Discuss additional components that could be added into the cementation condition
 - Add a table comparing different concentration & ratio and its results
+*/
 
 === Application Method
+Currently, three different application method exists: injection, surface percolation, and pre-mixing method.
+
+==== Injection Method
+Injection is the most common MICP application method and have been used from 50 mL samples up to large scale field testing @imranDurabilityImprovementBiocemented2022@dejongBiomediatedSoilImprovement2010. In its application, bacterial culture and cementation solution are injected through soil sample until saturation. Liquid cover containing culture media is then maintained throughout the treatment period @harkesFixationDistributionBacterial2010@imranDurabilityImprovementBiocemented2022. The rate and uniformity of precipitation are controlled by the injection flowrate @alqabanyFactorsAffectingEfficiency2011. Disadvantage of this method is the difficulty in ensuring proper saturation and the heavy machinery required to achieve this at a large scale @mujahStateoftheArtReviewBiocementation2017.
+
+==== Surface Percolation Method
+Surface percolation is done by spraying or trickling bacterial culture and cementation solution onto the soil surface. Saturation is achieved by the free-draining of water movement, and thus not rely on heavy machinery. However, the effectiveness of this method depends on the infiltration rate and permeability of the soil. While cementation has been achieved up to 2 m deep, it is limited to 1 m deep for fine grained soils @mujahStateoftheArtReviewBiocementation2017.
+
+==== Pre-Mixing Method
+The last method aims to solve the issue of culture saturation by pre-mixing bacterial culture and cementation solution with the soil until homogeneity is achieved. Despite this, it is not preferred for field application due to the disturbances it causes to the local soil @mujahStateoftheArtReviewBiocementation2017.
+
+Recently, a new devleopment is taking place on the pre-mixing method: the inclusion of fibres. In regular concrete, fibres, meshes, or wirings are often used to provide structural integrity and increase concrete's tensile strength. This is important as while concrete is strong in compression, it is less strong in tensile. Fibres also mitigates the propagation of micro-cracks by distributing load @raiApplicationsPropertiesFibre2014.
+
+For MICP, the inclusion of fibres serves an additional purpose; it provides a nucleation site for bacteria and calcite precipitation. Once mixed with soil, precipitation forms between the fibres and soil, improving anchorage and lateral confinement due to the random distribution of fibres @chauhanTensileStrengthEnhancement2026.
+
+==== Scalability
+Finally, it is important to discuss scalability of the different method. Out of the three describes above, the injection method has been used at the largest scale. However, its dependence on heavy machinery and the required water cover can hinder its application on large mine tailing site.
+
+On to the next two, modern mine tailing management are already using mixer to add flocculant into their tailings and are using sprinklers in the tailing field @martinezReutilizationRecyclingReprocessing. This is very similar to surface percolation method (sprinkler) and pre-mixing method (mixer), opening the possiblity to incorporate MICP into current tailing management practices without much equipment change.
+
+/*
 - Discuss the injection method in details; add diagram on how it is done
 - Discuss the percolation method -> spraying
 - Discuss the premixing method
 - Discuss its relation to the wet-curing method commonly used for concrete
 - Discuss the addition of fibres into the solution
 - Discuss an assembly to do percolation + premixing
+*/
 
 == DON'T FORGET TO COMMENT THIS OUT LATER!!!
 #bibliography("../references.bib")
