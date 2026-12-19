@@ -1,5 +1,4 @@
 #import "globals.typ": *
-#import "util.typ": *
 
 #let thesis(
     // Cover page info
@@ -93,24 +92,35 @@
         }
     }
 
-    show: equate.with(breakable: true, sub-numbering: false)
-    // https://github.com/typst/typst/discussions/1917#discussioncomment-6703472
-    // https://github.com/EpicEricEE/typst-equate/issues/11#issuecomment-2633709934
+    show math.equation: set block(breakable: true)
     set math.equation(
         numbering: n => numbering(
             "(1.1)",
             counter(heading).get().first(),
             n,
         ),
-        supplement: none,
+        supplement: [Eq],
     )
 
     show ref: it => {
-        if it.element != none and it.element.func() == math.equation {
-            // custom reference for equations
-            link(it.target)[#it]
-        } else {
+        let el = it.element
+        if el == none or el.func() != math.equation {
             it
+        } else {
+            let loc = el.location()
+            let chapter-headings = query(heading.where(level: 1).before(loc))
+            let chapter-heading = chapter-headings.at(-1, default: none)
+            let appendix = (
+                chapter-heading != none and chapter-heading.numbering == "A.1"
+            )
+            let chapter-number = counter(heading).at(loc).first()
+            let equation-number = counter(math.equation).at(loc).first()
+            let number = if appendix {
+                [(#numbering("A.1", chapter-number, equation-number))]
+            } else {
+                numbering("(1.1)", chapter-number, equation-number)
+            }
+            link(loc)[Eq #number]
         }
     }
 

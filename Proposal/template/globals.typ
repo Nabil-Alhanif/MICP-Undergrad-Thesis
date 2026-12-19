@@ -1,5 +1,6 @@
+#import "util.typ": *
+
 #import "@preview/physica:0.9.5": *
-#import "@preview/equate:0.3.2": *
 #import "@preview/unify:0.7.1": *
 #import "@preview/chemformula:0.1.3": ch
 #import "@preview/lilaq:0.6.0" as lq

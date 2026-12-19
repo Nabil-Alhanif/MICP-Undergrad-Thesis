@@ -26,7 +26,7 @@ The second main media composition is hay leachate. In 2016, BC's hay farmlands a
 
 A third low-cost media component used is bakery yeast extract. This will provide micronutrients and amino acids to the culture. Bakery yeast extract had successfully been used to grow urealytic bacteria by Omoregie et al @omoregieLowcostCultivationSporosarcina2019. Thus, it can be utilised in this study.
 
-Lastly, Luria-Bertani broth at pH 7 is used as the baseline media control. Detailed medium composition are listed in @tab:low-cost-media-comp below. Note that bakery yeast extract for molasses is used to balance carbon content of hay leachate medium. The required composition is currently calculated based on stoichiometry, as detailed in \<APPENDIX>, but will be replaced by chemical oxygen demand in the future.
+Lastly, Luria-Bertani broth at pH 7 is used as the baseline media control. Detailed medium composition are listed in @tab:low-cost-media-comp below. Note that bakery yeast extract for molasses is used to balance carbon content of hay leachate medium. The required composition is currently calculated based on stoichiometry, as detailed in @app:carbon-balance-calcs, but will be replaced by chemical oxygen demand in the future @williamsOptimizationGrowthMedium2016.
 
 /*Note that bakery yeast extract is used to balance the carbon content of molasses and hay leachate medium based on stoichiometry \<APPENDIX>; .*/
 

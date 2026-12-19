@@ -208,7 +208,7 @@ In light of this, future urease activity measurement will have to be done with t
 == Calcite Precipitation
 In November, cementation solution was tested in 15 mL falcon tubes with 20% v/v culture, 0.5 M urea, and 0.5 M #ch[CaCl2]. Buffer of 10 g/L NH4Cl and 2.12 g/L NaHCO3 is added for some samples. Solution is left at room temperature without shaking for 1 day before filtering. Unfortunately, while some precipitates are visible along the walls of the tube, the filtered precipitates mass is not quantifiable.
 
-In December, cementation test is repeated with higher concentration culture and incubated at 27$degree$C with shaking at 150 RPM for seven days. A much larger amount of precipitates are observed to the point it significantly fouls the filters. Currently, these solutions are stil being filtered. Pictures of precipitation samples are included in \<APPENDIX>.
+In December, cementation test is repeated with higher concentration culture and incubated at 27$degree$C with shaking at 150 RPM for seven days. A much larger amount of precipitates are observed to the point it significantly fouls the filters. Currently, these solutions are stil being filtered. Pictures of precipitation samples are included in @app:calcite-pictures.
 
 == DON'T FORGET TO COMMENT THIS LATER!!!
 #bibliography("../references.bib")

@@ -46,6 +46,13 @@
 #counter(heading).update(0)
 
 #set heading(numbering: "A.1", supplement: [Appendix])
+#set math.equation(
+    numbering: n => numbering(
+        "(A.1)",
+        counter(heading).get().first(),
+        n,
+    ),
+)
 #set figure(
     numbering: n => numbering(
         "A-1",
