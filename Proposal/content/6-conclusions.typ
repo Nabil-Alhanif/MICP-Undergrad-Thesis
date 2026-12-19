@@ -19,7 +19,14 @@ This thesis investigates the use of low-cost industrial media, namely molasses a
 Preliminary experimentation successfully grew environmental mine-site bacteria and induced calcite precipitation in test tubes, indicating their potential uses for MICP. Further, surface percolation and fibres pre-mixing are selected for application due to their similarities with several unit operations of mine tailing management, namely mixers and sprinklers.
 
 #pagebreak()
-#set page(flipped: true)
+#set page(flipped: true, header: context {
+    show linebreak: none
+    if calc.odd(here().page()) {
+        align(right, emph(hydra(2, skip-starting: false)))
+    } else {
+        align(left, emph(hydra(1, skip-starting: false)))
+    }
+})
 == Timeline & Milestones
 
 #align(center)[

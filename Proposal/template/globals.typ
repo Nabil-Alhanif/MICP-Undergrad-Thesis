@@ -16,6 +16,7 @@
 #import "@preview/dashy-todo:0.0.2": *
 #import "@preview/embiggen:0.0.1": *
 #import "@preview/booktabs:0.0.4": *
+#import "@preview/hydra:0.6.2": hydra
 
 #let color-main = rgb("#12346c")
 

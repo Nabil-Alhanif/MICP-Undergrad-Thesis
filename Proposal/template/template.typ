@@ -1,6 +1,5 @@
 #import "globals.typ": *
 #import "util.typ": *
-#import "@preview/hydra:0.6.2": hydra
 
 #let thesis(
     // Cover page info
