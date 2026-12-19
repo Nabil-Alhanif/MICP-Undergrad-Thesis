@@ -68,12 +68,12 @@ Lastly, Luria-Bertani broth at pH 7 is used as the baseline media control. Detai
 ==== Additional Growth Medium Composition
 In addition to the main media composition listed in @tab:low-cost-media-comp above, the following will be added to all media to promote growth and cellular activity:
 
-- Trace elements, 5 mL/L @lapierreRevealingNutritionalRequirements2020
+- Iron, 5 mL/L @lapierreRevealingNutritionalRequirements2020
 - Micronutrients, 50 mL/L @lapierreRevealingNutritionalRequirements2020
 - #ch[K2HPO4], 1.7 g/L @lapierreRevealingNutritionalRequirements2020
 - Urea, 20 g/L @EvaluationMicrobiallyInduced2026@lapierreRevealingNutritionalRequirements2020
 
-Full composition of trace elements and micronutrients are listed in \<APPENDIX>.
+Full composition of trace elements (iron and micronutrients) are listed in @app:trace-element-composition. Note that in a mine tailing environment, trace elements are provided by metals in the environment.
 
 === Growth Characterisation
 Before growth characterisation can begin, each bacteria group will be passaged for at least three times to make sure that they have adapted.

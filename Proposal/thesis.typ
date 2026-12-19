@@ -53,6 +53,5 @@
         n,
     ),
 )
-#include "content/appendix/a-guide.typ"
-#include "content/appendix/b-annot-bib.typ"
-#include "content/appendix/c-plan.typ"
+#include "content/appendix/a-culture-media.typ"
+#include "content/appendix/b-precipitation.typ"
