@@ -430,6 +430,12 @@
 
         This thesis was written using #strong(link("http://github.com/typst/typst/")[Typst]), a modern typesetting system with an open-source compiler. The initial template comes from #link("https://github.com/splines/typst-starter")[Typst-Starter].
 
+        Generative AI was used only for document styling and short literature search from manually-compiled references. Where used, any references taken from AI are manually verified.
+
+        Grammarly was used for grammar checking and is NOT used to write any parts from scratch.
+
+        All content and writing are of the author's own, and the author is solely responsible for the content of this thesis proposal.
+
         #v(1.5em)
         #line(length: 100%, stroke: 0.5pt)
         #v(1em)
@@ -440,16 +446,18 @@
         GitHub Copilot \[AI chatbot powered by Large Language Models (LLMs), integrated into VSCode\] was used to assist with writing (formulation and wording) and coding. Any output by LLMs was critically reviewed and edited by the author, and all final decisions regarding content and phrasing were made by the author. The author is solely responsible for the content of this thesis.
         */
 
-        I hereby declare that I have written this thesis independently and have not used any sources or aids other than those specified.
+        I hereby declare that I have written this thesis proposal independently and have not used any sources or aids other than those specified.
 
         /*
         Ich versichere, dass ich diese Arbeit selbstständig verfasst und keine anderen als die angegebenen Quellen und Hilfsmittel benutzt habe.
         */
 
-        Place#todo[insert place],
+        //Place#todo[insert place],
+        Vancouver,
         #date.display("[month repr:long] [day padding:none], [year]")
 
-        #todo[Insert your signature]
+        //#todo[Insert your signature]
+        #image("../assets/ttd-hitam.png", width: 20%)
 
         _ #author.name _
     ]
