@@ -46,6 +46,13 @@
 #counter(heading).update(0)
 
 #set heading(numbering: "A.1", supplement: [Appendix])
+#set figure(
+    numbering: n => numbering(
+        "A-1",
+        counter(heading).get().first(),
+        n,
+    ),
+)
 #include "content/appendix/a-guide.typ"
 #include "content/appendix/b-annot-bib.typ"
 #include "content/appendix/c-plan.typ"
