@@ -436,6 +436,8 @@
 
         All content and writing are of the author's own, and the author is solely responsible for the content of this thesis proposal.
 
+        Raw source code of this thesis is availabe through GitHub: #link("https://github.com/Nabil-Alhanif/MICP-Undergrad-Thesis").
+
         #v(1.5em)
         #line(length: 100%, stroke: 0.5pt)
         #v(1em)

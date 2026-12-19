@@ -138,6 +138,7 @@ Trace elements follows the composition defined by Lapierre et al. @lapierreRevea
     caption: [Composition of Micronutrient Stock Solution],
 ) <tab:micronutrient-stock-composition>
 
-
+/*
 == DON'T FORGET TO COMMENT THIS LATER!!!
 #bibliography("../../references.bib")
+*/

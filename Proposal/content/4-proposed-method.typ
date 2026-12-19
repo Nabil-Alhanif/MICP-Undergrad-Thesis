@@ -162,6 +162,7 @@ What to write:
         Maybe do SEM to see how well dispersed the calcifications are 
 */
 
+/*
 == DON'T FORGET TO COMMENT THIS LATER!!!
 #bibliography("../references.bib")
-
+*/

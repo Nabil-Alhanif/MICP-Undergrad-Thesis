@@ -151,6 +151,7 @@ Urease activity is calculated from conductivity changes measured by a conductivi
 #figure(
     table(
         columns: (1.5fr, 1fr, 1.8fr),
+        align: (left, center, center),
         inset: 0.5em,
         stroke: none,
         toprule(),
@@ -196,7 +197,7 @@ In December, conductivity readings were re-run multiple times using _S. pasteuri
             mark: none,
         ),
     ),
-    caption: [Conductivity reading over time for LB 7 sample.],
+    caption: [Conductivity reading over time for an LB 7 sample.],
 ) <fig:conductivity-lb7-1>
 
 The conductivity probe is initially submerged in 30 mL of 2 M urea for baseline measurement. 10 mL concentrated culture (OD600 \~ 12) is then added. This corresponds to the conductivity spike in @fig:conductivity-lb7-1 around 25 seconds. Conductivity quickly drops to 6.32 mS/cm as the solution is mixed and stays in that range for the entire 5 minutes.
@@ -210,5 +211,7 @@ In November, cementation solution was tested in 15 mL Falcon tubes with 20% v/v 
 
 In December, the cementation test is repeated with concentrated culture and incubated at 27$degree$C with shaking at 150 RPM for seven days. A much larger amount of precipitate is observed, to the point that it significantly fouls the filters. Currently, these solutions are still being filtered. Pictures of precipitation samples are included in @app:calcite-pictures.
 
+/*
 == DON'T FORGET TO COMMENT THIS LATER!!!
 #bibliography("../references.bib")
+*/

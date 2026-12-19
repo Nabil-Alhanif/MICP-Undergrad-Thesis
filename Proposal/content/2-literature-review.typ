@@ -156,7 +156,7 @@ To minimise medium-associated costs, many researchers have looked into alternati
 
         bottomrule(),
     ),
-    caption: [Comparison of low-cost medium design reported in literature],
+    caption: [Comparison of Low-Cost Medium Design Reported in Literature],
 ) <tab:low-cost-media-litrev>
 
 /*
@@ -212,5 +212,7 @@ On to the next two, modern mine tailings management is already using mixers to a
 - Discuss an assembly to do percolation + premixing
 */
 
+/*
 == DON'T FORGET TO COMMENT THIS OUT LATER!!!
 #bibliography("../references.bib")
+*/

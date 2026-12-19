@@ -23,7 +23,7 @@
     //abstract-de: include "content/abstract-de.typ",
 )
 
-#set cite(style: "springer-basic")
+//#set cite(style: "springer-basic")
 #show: booktabs-default-table-style
 
 #outline(depth: 2)

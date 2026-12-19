@@ -25,5 +25,7 @@ Because of this aggregating and strengthening effect, MICP has been increasingly
 Another challenge in MICP biocementation is the application method. The most common application technique in current MICP research is the injection method, in which bacterial culture and cementing solutions are injected into a soil column, and excess solution is flushed out at a regular pace for bacterial stabilisation. Afterwards, water cover is maintained over the soil over the curing period to maintain full saturation @imranDurabilityImprovementBiocemented2022@mujahStateoftheArtReviewBiocementation2017. While this method has proven to work, it is inefficient because bacterial activity is lost and the high culture volume requirement is not practical for field application @harkesFixationDistributionBacterial2010.
 
 
+/*
 == DON'T FORGET TO COMMENT THIS LATER!!!
 #bibliography("../references.bib")
+*/
