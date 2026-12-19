@@ -8,15 +8,15 @@
 = Conclusions
 
 == Summaries
-Mine tailings will continue to be produced as long as mining operations continues. Currently, the majority of mines uses tailing or settling ponds for tailings management. Such ponds could be at risk of dam failures and often goes into disrepair after mine closure. Other methodologies includes mine backfilling and thickening method, but are still at risk of pollution release due to dust generation. One potential solution to this issue is soil solidification.
+Mine tailings will continue to be produced as long as mining operations continue. Currently, the majority of mines use tailings or settling ponds for tailings management. These ponds are at risk of dam failures and often fall into disrepair after mine closure. Other methodologies include mine backfilling and the thickening method, but they are still at risk of pollution release due to dust generation. One potential solution is soil solidification.
 
-Biocementation is an example of soil solidifacation, using microbial cellular activities to precipitate calcium carbonate, clumping fine, sandy particulates into coarser, rock-like aggregates. Microbially induced calcite precipitation (MICP) applies biocementation via urealytic bacteria through urea hydrolysis. The model organism for MICP is _S. pasteurii_, although many other urealytic bacteria exists.
+Biocementation is a form of soil solidification that uses microbial activity to precipitate calcium carbonate, clumping fine, sandy particles into coarser, rock-like aggregates. Microbially induced calcite precipitation (MICP) uses urealytic bacteria to precipitate calcite via urea hydrolysis. The model organism for MICP is _S. pasteurii_, although many other urealytic bacteria exist.
 
-Although MICP has previously been used in field tests, large scale field application is still limited. This is due to many factors, including costs of the technology, complexity of application method, and difficulty in ensuring uniform precipitation.
+Although MICP has previously been used in field tests, large-scale field application remains limited. This is due to many factors, including the cost of the technology, the complexity of the application method, and the difficulty of ensuring uniform precipitation.
 
-This thesis investigates the use of low-cost industrial media, namely molasses and hay leachate, that are readily available in British Columbia compared to lab-grade LB media. Optimum cementation condition is also assessed through central composite design. Finally, surface percolation with fibres pre-mixing will be tested as an alternative application method.
+This thesis investigates the use of low-cost industrial media, namely molasses and hay leachate, which are readily available in British Columbia, compared with lab-grade LB media. The optimum cementation condition is also assessed using a central composite design. Finally, surface percolation with fibre pre-mixing will be tested as an alternative application method.
 
-Preliminary experimentation successfully grew environmental mine-site bacteria and induced calcite precipitation in test tubes, indicating their potential uses for MICP. Further, surface percolation and fibres pre-mixing are selected for application due to their similarities with several unit operations of mine tailing management, namely mixers and sprinklers.
+Preliminary experimentation successfully grew environmental mine-site bacteria and induced calcite precipitation in test tubes, indicating their potential uses for MICP. Further, surface percolation and fibre pre-mixing were selected for application due to their similarities with several unit operations in mine tailings management, namely mixers and sprinklers.
 
 #pagebreak()
 #set page(flipped: true, header: context {
