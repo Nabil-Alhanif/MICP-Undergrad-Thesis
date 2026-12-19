@@ -6,10 +6,10 @@
 ]
 
 = Preliminary Results
-Current work is intended as proof of concepts for the proposed Phase 1 and 2. As such, standard LB media and pure _S. pasteurii_ sample are the main focus.
+Current work is intended as a proof of concept for the proposed Phases 1 and 2. As such, standard LB media and pure _S. pasteurii_ samples are the main focus.
 
 == Growth Characteristic
-Dedicated growth experimentation was done once in November. All three bacteria group were tested with pH 7 LB media. Culture is incubated at 30$degree$C and shaked at 150 RPM for 4 hours. OD600 reading is measured with NanoDrop (ThermoFisher) in a 30 minutes interval and is plotted in @fig:prelim-growth-rate below.
+Dedicated growth experimentation was done once in November. All three bacterial groups were tested with pH 7 LB media. Cultures were incubated at 30$degree$C and shaken at 150 RPM for 4 hours. OD600 readings were measured with a NanoDrop One (Thermo Fisher Scientific) at 30-minute intervals and plotted in @fig:prelim-growth-rate below.
 
 #let xs = (0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4)
 
@@ -64,7 +64,7 @@ Dedicated growth experimentation was done once in November. All three bacteria g
     caption: [OD600 measurements of culture grown in LB media],
 ) <fig:prelim-growth-rate>
 
-It is observed that _S. pasteurii_ has a longer lag phase compared to the two environmental sample. I hypothesised that this is due to the medium being at pH 7, lower than the optimum of pH 9 for _S. pasteurii_. To test this hypothesis, a second trial was conducted with LB at pH 7 and 9 with duplicate. Culture is incubated at 37$degree$C and shaked at 150 RPM for 24 hours.
+It is observed that _S. pasteurii_ has a longer lag phase compared to the two environmental samples. I hypothesised that this is because the medium was at pH 7, lower than the optimum pH of 9 for _S. pasteurii_. To test this hypothesis, a second trial was conducted with LB at pH 7 and 9 in duplicate. The culture was incubated at 37$degree$C and shaken at 150 RPM for 24 hours.
 #let sample-names = (
     /*"Control",*/
     "LB7 (Sample 1)",
@@ -142,11 +142,11 @@ It is observed that _S. pasteurii_ has a longer lag phase compared to the two en
     caption: [OD600 of 24 Hours _S. pasteurii_ Culture in LB pH 7 and 9],
 ) <tab:od-screening-summary>
 
-Interestingly, OD reading at pH 9 is much lower than pH 7, very close to the blank LB control. As the _S. pasteurii_ had previously been grown in LB pH 7 in the lab, they seem to have adapted to the lower pH compared to natural _S. pasteurii_ strain.
+Interestingly, OD reading at pH 9 is much lower than at pH 7, very close to the blank LB control. As the _S. pasteurii_ had previously been grown in LB at pH 7 in the lab, they seem to have adapted to the lower pH compared to the natural _S. pasteurii_ strain.
 
 
 == Urease Activity
-Urease activity is calculated from conductivity changes measured by a conductivity meter (inoLab, phCond 7200) over a 5 minute period. For the first experimental run, 1 mL cell culture is added to 9 mL urea solution to a final urea concentration of 1.5 M @whiffinMicrobialCaCO3Precipitation2004. Peculiarly, conductivity reading decreases after 5 minutes, contrary to what literature suggests @omoregieBioprecipitationCalciumCarbonate2021. This is shown in @tab:prelim-urease-activity below. Note that this issue had been missed for proposal presentation, and the reported urease activity was calculated from the absolute value of conductivity change.
+Urease activity is calculated from conductivity changes measured by a conductivity meter (inoLab, phCond 7200) over 5 minutes. For the first experimental run, 1 mL of cell culture is added to 9 mL of urea solution to a final urea concentration of 1.5 M @whiffinMicrobialCaCO3Precipitation2004. Peculiarly, the conductivity reading decreases after 5 minutes, contrary to what the literature suggests @omoregieBioprecipitationCalciumCarbonate2021. This is shown in @tab:prelim-urease-activity below. Note that this issue was missed for the proposal presentation, and the reported urease activity was calculated from the absolute value of the conductivity change.
 
 #figure(
     table(
@@ -172,7 +172,7 @@ Urease activity is calculated from conductivity changes measured by a conductivi
     caption: [Preliminary Measurement of Conductivity Change],
 )<tab:prelim-urease-activity>
 
-In December, conductivity reading was re-run multiple times using _S. pasteurii_ culture in LB 7 and 9. This time, the entire duration was recorded with a camera and transcribed to get the full curve of conductivity change. Volume was also increased to 40 mL, using concentrated culture. One run data for LB 7 is shown in @fig:conductivity-lb7-1.
+In December, conductivity readings were re-run multiple times using _S. pasteurii_ culture in LB 7 and 9. This time, I recorded the entire duration with a camera and transcribed it to obtain the full conductivity change curve. The volume was also increased to 40 mL, and a concentrated culture was used. One run data for LB 7 is shown in @fig:conductivity-lb7-1.
 
 #let conductivity-csv = csv(
     "../assets/Conductivity Reading Data(LB7-1)_filled.csv",
@@ -199,16 +199,16 @@ In December, conductivity reading was re-run multiple times using _S. pasteurii_
     caption: [Conductivity reading over time for LB 7 sample.],
 ) <fig:conductivity-lb7-1>
 
-The conductivity probe is initially submerged in 30 mL 2 M urea for baseline measurement. 10 mL concentrated culture (OD600 \~ 12) is then added. This corresponds to the spike in conductivity in @fig:conductivity-lb7-1 around 25 seconds. Conductivity quickly drops to 6.32 mS/cm as the solution is mixed and stays in that range for the entire 5 minutes.
+The conductivity probe is initially submerged in 30 mL of 2 M urea for baseline measurement. 10 mL concentrated culture (OD600 \~ 12) is then added. This corresponds to the conductivity spike in @fig:conductivity-lb7-1 around 25 seconds. Conductivity quickly drops to 6.32 mS/cm as the solution is mixed and stays in that range for the entire 5 minutes.
 
-Upon further inspection of literature, conductivity change appears to be in single digit $mu$S/cm range @lapierreRevisitingUreaseProduction2024. This proves to be problematic as the conductivity meter I'm using converts the unit to mS/cm above 2000 $mu$S/cm and only reports to the tens of $mu$S/cm. As a result, single digit changes in $mu$S/cm is not observable.
+Upon further literature review, the conductivity change appears to be in the single-digit $mu$S/cm range @lapierreRevisitingUreaseProduction2024. This proves to be problematic as the conductivity meter I'm using converts the unit to mS/cm above 2000 $mu$S/cm and only reports to the tens of $mu$S/cm. As a result, single-digit changes in $mu$S/cm are not observable.
 
-In light of this, future urease activity measurement will have to be done with the colourimetry method as described by Cui et al @cuiQuantitativeHighthroughputUrease2022. It might also be possible to limit conductivity reading to below 2000 $mu$S/cm by using less media, but this is yet to be tested.
+In light of this, future urease activity measurements will have to be done using the colourimetric method described by Cui et al. @cuiQuantitativeHighthroughputUrease2022. It might also be possible to limit conductivity readings to below 2000 $mu$S/cm by using less media, but this is yet to be tested.
 
 == Calcite Precipitation
-In November, cementation solution was tested in 15 mL falcon tubes with 20% v/v culture, 0.5 M urea, and 0.5 M #ch[CaCl2]. Buffer of 10 g/L NH4Cl and 2.12 g/L NaHCO3 is added for some samples. Solution is left at room temperature without shaking for 1 day before filtering. Unfortunately, while some precipitates are visible along the walls of the tube, the filtered precipitates mass is not quantifiable.
+In November, cementation solution was tested in 15 mL Falcon tubes with 20% v/v culture, 0.5 M urea, and 0.5 M #ch[CaCl2]. A buffer of 10 g/L NH4Cl and 2.12 g/L NaHCO3 was added to some samples. The solution is left at room temperature without shaking for 1 day before filtering. Unfortunately, although some precipitates are visible along the walls of the tube, the mass of the filtered precipitates is not quantifiable.
 
-In December, cementation test is repeated with higher concentration culture and incubated at 27$degree$C with shaking at 150 RPM for seven days. A much larger amount of precipitates are observed to the point it significantly fouls the filters. Currently, these solutions are stil being filtered. Pictures of precipitation samples are included in @app:calcite-pictures.
+In December, the cementation test is repeated with concentrated culture and incubated at 27$degree$C with shaking at 150 RPM for seven days. A much larger amount of precipitate is observed, to the point that it significantly fouls the filters. Currently, these solutions are still being filtered. Pictures of precipitation samples are included in @app:calcite-pictures.
 
 == DON'T FORGET TO COMMENT THIS LATER!!!
 #bibliography("../references.bib")
